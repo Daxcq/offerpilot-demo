@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://0008f78bf608f8.app.lhr.life; form-action 'none'; base-uri 'none'">
+  <meta name="offerpilot-api" content="https://0008f78bf608f8.app.lhr.life">
+  <title>在线体验 · OfferPilot</title>
+  <link rel="stylesheet" href="./live.css">
+  <script src="./live.js" defer></script>
+</head>
+<body>
+  <header class="page-bar">
+    <a class="brand" href="./">OfferPilot</a>
+    <a href="./">返回样例工作台</a>
+  </header>
+  <main>
+    <header class="intro">
+      <h1>在线体验</h1>
+      <p>和 AI 聊聊求职准备，或选一个样例岗位完成一场文字面试。请使用虚构资料。会话在本次页面体验期间保留。</p>
+    </header>
+    <nav class="experience-nav" aria-label="体验模式">
+      <a id="chat-nav" href="#chat">AI 对话</a>
+      <a id="interview-nav" href="#interview">模拟面试</a>
+    </nav>
+    <section class="card" aria-labelledby="chat-title" id="chat-panel">
+      <h2 id="chat-title">求职助理</h2>
+      <ol class="history" id="chat-history" role="log" aria-label="对话记录"></ol>
+      <form id="chat-form">
+        <label for="chat-input">你的消息</label>
+        <textarea id="chat-input" rows="3" maxlength="500" required placeholder="例如：技术面试里怎么介绍一个项目？"></textarea>
+        <button type="submit" id="chat-send">发送消息</button>
+      </form>
+    </section>
+    <section class="card" aria-labelledby="interview-title" id="interview-panel" hidden>
+      <h2 id="interview-title">文字模拟面试</h2>
+      <p>最多回答 3 道题。至少回答 1 道后，可以提前结束并查看复盘。</p>
+      <form id="start-form">
+        <label for="role">目标岗位</label>
+        <select id="role">
+          <option>产品经理</option>
+          <option>软件工程师</option>
+          <option>数据分析师</option>
+        </select>
+        <button type="submit" id="start-interview">开始面试</button>
+      </form>
+      <p id="progress" hidden></p>
+      <ol class="history" id="interview-history" role="log" aria-label="面试记录"></ol>
+      <form id="answer-form" hidden>
+        <label for="answer-input">你的回答</label>
+        <textarea id="answer-input" rows="4" maxlength="850" required></textarea>
+        <button type="submit" id="submit-answer">提交回答</button>
+      </form>
+      <button class="secondary" type="button" id="finish-interview" hidden>结束并查看复盘</button>
+      <section id="report" class="report" aria-labelledby="report-title" hidden>
+        <h3 id="report-title">面试复盘</h3>
+        <dl>
+          <dt>亮点</dt><dd id="report-strength"></dd>
+          <dt>作答依据</dt><dd id="report-evidence"></dd>
+          <dt>下一步改进</dt><dd id="report-priority"></dd>
+        </dl>
+      </section>
+    </section>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

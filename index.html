@@ -71,7 +71,7 @@
     </aside>
 
     <div class="main-column" id="main">
-<p class="pages-notice pages-notice-legacy">公开展示版 · 虚构样例。可以浏览岗位、资料和复盘。AI、数据写入和平台操作需在本机版使用。 <a href="https://github.com/Casten-Wang/offerpilot/tree/da9c4b734642d3b323f8b90ba40ba625ba620e3d">查看源码</a></p>
+<p class="pages-notice pages-notice-legacy">公开展示版 · 虚构样例。 <a href="./live.html#chat">AI 对话</a> · <a href="./live.html#interview">模拟面试</a></p>
       <header class="topbar">
         <div class="topbar-heading">
           <h1 id="topbar-title">首页</h1>
@@ -100,7 +100,7 @@
               </div>
             </nav>
             <div class="wb-stage">
-            <p class="pages-notice">公开展示版 · 虚构样例。可以浏览岗位、资料和复盘。AI、数据写入和平台操作需在本机版使用。 <a href="https://github.com/Casten-Wang/offerpilot/tree/da9c4b734642d3b323f8b90ba40ba625ba620e3d">查看源码</a></p>
+            <p class="pages-notice">公开展示版 · 虚构样例。 <a href="./live.html#chat">AI 对话</a> · <a href="./live.html#interview">模拟面试</a></p>
 <header class="wb-toolbar">
               <div class="wb-title-row"><button type="button" id="wb-back" class="button button-quiet button-small" hidden>返回</button><button type="button" id="wb-home-button" class="wb-title-home" title="工作台首页" aria-label="工作台首页">工作台</button><span id="wb-breadcrumb" aria-live="polite"></span><span id="wb-task-state" class="wb-task-state" hidden></span></div>
               <div class="wb-toolbar-actions"><button type="button" id="wb-history-button" class="button button-quiet">任务记录</button><button type="button" id="wb-assistant-toggle" class="button button-quiet" aria-expanded="false">展开任务对话</button></div>
@@ -121,7 +121,7 @@
                 <section id="wb-start" class="wb-start" aria-labelledby="wb-start-title">
                   <div class="wb-start-main">
                     <h2 id="wb-start-title">浏览求职工作台</h2>
-                    <p class="wb-start-lede">从样例岗位池打开一条岗位，查看原始描述和筛选信息。通过「我的资料」查看示例简历，通过「全部功能」浏览面试复盘。</p>
+                    <p class="wb-start-lede">向 AI 提问，或选一个样例岗位完成一场有追问和复盘的文字面试。也可以在工作台浏览虚构岗位和简历。</p>
                     <form id="wb-goal-form" class="wb-goal">
                       <label for="wb-goal-input" class="wb-visually-hidden">求职目标</label>
                       <textarea id="wb-goal-input" rows="3" maxlength="12000" aria-describedby="wb-goal-status" placeholder="例如：帮我找上海的 AI 应用岗位，准备申请材料，再练一轮面试。"></textarea>
@@ -133,6 +133,8 @@
                       </div>
                     </form>
                     <div class="wb-intents" role="group" aria-label="任务类型">
+                      <a class="wb-intent pages-live-link" href="./live.html#chat">体验 AI 对话</a>
+                      <a class="wb-intent pages-live-link" href="./live.html#interview">体验模拟面试</a>
                       <button type="button" class="wb-intent" data-wb-intent="jobs">浏览样例岗位</button>
                       <button type="button" class="wb-intent" data-wb-intent="application">准备申请</button>
                       <button type="button" class="wb-intent" data-wb-intent="interview">练习面试</button>
