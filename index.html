@@ -1,0 +1,1875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>秋招规划师 | OfferPilot</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./offer-theme.css">
+  <link rel="stylesheet" href="./ui-signals.css">
+  <link rel="stylesheet" href="./career-resume.css">
+  <link rel="stylesheet" href="./sg-base.css">
+  <link rel="stylesheet" href="./sg-pipeline.css">
+  <link rel="stylesheet" href="./sg-tools.css">
+  <link rel="stylesheet" href="./mj-base.css">
+  <link rel="stylesheet" href="./mj-pages.css">
+<link rel="stylesheet" href="./workbench-agent.css">
+<link rel="stylesheet" href="./workbench.css">
+<link rel="stylesheet" href="./comprehensive-interview.css">
+  <link rel="stylesheet" href="./showcase.css">
+</head>
+<body class="offer-ui">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-follow" id="ambient-follow"></div>
+  </div>
+  <div class="offer-ticker offer-ticker-top" aria-hidden="true">
+    <div class="offer-track"><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span></div>
+  </div>
+  <div class="offer-ticker offer-ticker-bottom" aria-hidden="true">
+    <div class="offer-track offer-track-reverse"><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span><span>OFFER</span></div>
+  </div>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="工作台导航与设置">
+      <div class="brand">
+        <span class="brand-rule" aria-hidden="true"></span>
+        <div>
+          <p class="brand-title">秋招规划师</p>
+          <p class="brand-sub">OfferPilot 公开展示版</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <p class="nav-group-label">核心流程</p>
+        <button class="nav-item is-active" type="button" data-hub="workbench" data-view="workbench" aria-current="page"><span class="nav-index" aria-hidden="true">01</span><span class="nav-text"><span>首页</span><small>今天要做的事</small></span></button>
+        <button class="nav-item" type="button" data-hub="agent" data-view="agent"><span class="nav-index" aria-hidden="true">02</span><span class="nav-text"><span>对话助理</span><small>Agent 对话</small></span></button>
+        <button class="nav-item" type="button" data-hub="find" data-view="collect"><span class="nav-index" aria-hidden="true">03</span><span class="nav-text"><span>岗位流水线</span><small>采集、筛选、通过、回复</small></span><span class="hr-nav-unread" id="hr-nav-unread" aria-label="未读 HR 消息" hidden></span></button>
+        <p class="nav-group-label">成长工具</p>
+        <button class="nav-item" type="button" data-hub="profile" data-view="profile"><span class="nav-index" aria-hidden="true">04</span><span class="nav-text"><span>个人资料</span><small>资料与偏好</small></span></button>
+        <button class="nav-item" type="button" data-hub="resume" data-view="resume"><span class="nav-index" aria-hidden="true">05</span><span class="nav-text"><span>定制简历</span><small>简历检查</small></span></button>
+        <button class="nav-item" type="button" data-hub="interview" data-view="interview"><span class="nav-index" aria-hidden="true">06</span><span class="nav-text"><span>模拟面试</span><small>题单与复盘</small></span></button>
+        <button class="nav-item" type="button" data-hub="push" data-view="push"><span class="nav-index" aria-hidden="true">07</span><span class="nav-text"><span>信息推送</span><small>通知预览</small></span></button>
+        <p class="nav-group-label">系统</p>
+        <button class="nav-item" type="button" data-hub="data" data-view="data"><span class="nav-index" aria-hidden="true">08</span><span class="nav-text"><span>设置</span><small>导出与运行边界</small></span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-block">
+          <p class="control-label" id="theme-label">外观</p>
+          <div class="segmented segmented-3" role="group" aria-labelledby="theme-label">
+            <button type="button" data-theme-choice="auto" aria-pressed="true">跟随系统</button>
+            <button type="button" data-theme-choice="light" aria-pressed="false">浅色</button>
+            <button type="button" data-theme-choice="dark" aria-pressed="false">深色</button>
+          </div>
+        </div>
+
+        <p class="sidebar-boundary">只在本机运行，不会自动投递。</p>
+      </div>
+    </aside>
+
+    <div class="main-column" id="main">
+<p class="pages-notice pages-notice-legacy">公开展示版 · 虚构样例。可以浏览岗位、资料和复盘。AI、数据写入和平台操作需在本机版使用。 <a href="https://github.com/Casten-Wang/offerpilot/tree/da9c4b734642d3b323f8b90ba40ba625ba620e3d">查看源码</a></p>
+      <header class="topbar">
+        <div class="topbar-heading">
+          <h1 id="topbar-title">首页</h1>
+        </div>
+        <div class="topbar-meta">
+          <p class="meta-line" id="generated-at">尚未载入本地数据</p>
+          <p class="loading-note" id="loading-note" hidden>正在更新…</p>
+          <button class="button button-quiet" type="button" id="refresh-button">刷新数据</button>
+        </div>
+      </header>
+
+      <div class="status status-info" id="status" role="status" aria-live="polite">正在载入本地数据…</div>
+
+      <div class="views" id="views" aria-busy="true">
+        <section class="view" id="view-workbench" data-view-panel="workbench" aria-labelledby="workbench-title">
+
+          <section id="wb-shell" class="wb-shell" aria-label="求职任务工作台" hidden>
+            <nav id="wb-tasknav" class="wb-tasknav" aria-label="任务导航">
+              <div class="wb-brand"><span class="wb-brand-mark" aria-hidden="true"></span><span>OfferPilot</span></div>
+              <button type="button" id="wb-new-task" class="button button-quiet wb-new-task">新任务</button>
+              <div class="wb-tasknav-foot">
+                <button type="button" id="wb-nav-profile" class="wb-foot-link" aria-label="我的资料" data-wb-open="profile">我的资料</button>
+                <button type="button" id="wb-all-tools" class="wb-foot-link" aria-label="全部功能" data-wb-open="tools">全部功能</button>
+                <button type="button" id="wb-settings-button" class="wb-foot-link" aria-label="设置" data-wb-open="settings">设置</button>
+                <a class="wb-foot-legacy" href="./?workbench=legacy">使用原工作台</a>
+              </div>
+            </nav>
+            <div class="wb-stage">
+            <p class="pages-notice">公开展示版 · 虚构样例。可以浏览岗位、资料和复盘。AI、数据写入和平台操作需在本机版使用。 <a href="https://github.com/Casten-Wang/offerpilot/tree/da9c4b734642d3b323f8b90ba40ba625ba620e3d">查看源码</a></p>
+<header class="wb-toolbar">
+              <div class="wb-title-row"><button type="button" id="wb-back" class="button button-quiet button-small" hidden>返回</button><button type="button" id="wb-home-button" class="wb-title-home" title="工作台首页" aria-label="工作台首页">工作台</button><span id="wb-breadcrumb" aria-live="polite"></span><span id="wb-task-state" class="wb-task-state" hidden></span></div>
+              <div class="wb-toolbar-actions"><button type="button" id="wb-history-button" class="button button-quiet">任务记录</button><button type="button" id="wb-assistant-toggle" class="button button-quiet" aria-expanded="false">展开任务对话</button></div>
+            </header>
+            <section id="wb-taskbar" class="wb-taskbar" aria-label="当前任务" hidden>
+              <div id="wb-context-strip" class="wb-context-strip">
+                <span class="wb-chip"><span class="wb-chip-label">目标岗位</span><span id="wb-strip-job">未选择</span></span>
+                <span class="wb-chip"><span class="wb-chip-label">简历</span><span id="wb-strip-version">未选择</span></span>
+                <span class="wb-chip"><span class="wb-chip-label">经历</span><span id="wb-strip-material">未选择</span></span>
+                <button type="button" id="wb-strip-edit" class="button button-quiet button-small">更改</button>
+              </div>
+              <ol id="wb-stepper" class="wb-stepper" aria-label="任务步骤"></ol>
+            </section>
+            <div class="wb-layout">
+              <div id="wb-main" class="wb-main" tabindex="-1">
+                <p id="wb-notice" class="wb-notice" role="status" aria-live="polite" hidden></p>
+                <div id="wb-approval-slot"></div><div id="wb-progress-slot"></div>
+                <section id="wb-start" class="wb-start" aria-labelledby="wb-start-title">
+                  <div class="wb-start-main">
+                    <h2 id="wb-start-title">浏览求职工作台</h2>
+                    <p class="wb-start-lede">从样例岗位池打开一条岗位，查看原始描述和筛选信息。通过「我的资料」查看示例简历，通过「全部功能」浏览面试复盘。</p>
+                    <form id="wb-goal-form" class="wb-goal">
+                      <label for="wb-goal-input" class="wb-visually-hidden">求职目标</label>
+                      <textarea id="wb-goal-input" rows="3" maxlength="12000" aria-describedby="wb-goal-status" placeholder="例如：帮我找上海的 AI 应用岗位，准备申请材料，再练一轮面试。"></textarea>
+                      <p id="wb-goal-status" class="wb-notice" role="status" hidden></p>
+                      <div class="wb-goal-actions">
+                        <button type="button" id="wb-goal-material" class="button button-quiet">简历或项目资料</button>
+                        <button type="button" id="wb-goal-paste-job" class="button button-quiet">粘贴岗位</button>
+                        <button type="submit" id="wb-goal-start" class="button wb-goal-submit">开始任务</button>
+                      </div>
+                    </form>
+                    <div class="wb-intents" role="group" aria-label="任务类型">
+                      <button type="button" class="wb-intent" data-wb-intent="jobs">浏览样例岗位</button>
+                      <button type="button" class="wb-intent" data-wb-intent="application">准备申请</button>
+                      <button type="button" class="wb-intent" data-wb-intent="interview">练习面试</button>
+                      <button type="button" class="wb-intent" data-wb-intent="notes">整理面经</button>
+                    </div>
+                  </div>
+                  <aside class="wb-start-side" aria-label="资料与连接">
+                    <section aria-labelledby="wb-side-materials-title">
+                      <h3 id="wb-side-materials-title">当前可用资料</h3>
+                      <ul id="wb-side-materials" class="wb-side-list"></ul>
+                      <button type="button" id="wb-side-add" class="button button-quiet button-small">补充资料</button>
+                    </section>
+                    <section aria-labelledby="wb-side-connections-title">
+                      <h3 id="wb-side-connections-title">连接状态</h3>
+                      <ul id="wb-side-connections" class="wb-side-list"></ul>
+                      <button type="button" id="wb-side-manage" class="button button-quiet button-small">管理连接</button>
+                    </section>
+                  </aside>
+                </section>
+                <section id="wb-task-history" aria-labelledby="wb-task-history-title" hidden>
+                  <h2 id="wb-task-history-title">任务记录</h2>
+                  <ul id="wb-task-list" class="wb-task-list" aria-labelledby="wb-task-history-title"></ul>
+                </section>
+                <section id="wb-jobs" class="wb-step-panel" aria-labelledby="wb-jobs-title" hidden>
+                  <div class="wb-heading"><div><h2 id="wb-jobs-title">候选岗位</h2><p id="wb-jobs-sub" class="wb-sub">从已有岗位中选择一个，再继续准备材料</p></div></div>
+                  <div class="wb-segment" role="tablist" aria-label="岗位来源">
+                    <button type="button" role="tab" id="wb-jobs-tab-pool" class="wb-segment-tab" aria-selected="true" aria-controls="wb-jobs-pool">已有岗位</button>
+                    <button type="button" role="tab" id="wb-jobs-tab-collect" class="wb-segment-tab" aria-selected="false" aria-controls="wb-jobs-collect">平台采集</button>
+                  </div>
+                  <div id="wb-jobs-pool" role="tabpanel" aria-labelledby="wb-jobs-tab-pool">
+                    <div class="wb-filter-row">
+                      <label>关键词<input id="wb-jobs-keyword" type="search" maxlength="100" placeholder="例如：AI 应用"></label>
+                      <label>城市<input id="wb-jobs-city" type="search" maxlength="50" placeholder="例如：上海"></label>
+                      <span id="wb-jobs-count" class="wb-sub" aria-live="polite"></span>
+                    </div>
+                    <div class="wb-table-wrap"><table class="wb-table" id="wb-jobs-table"><thead><tr><th scope="col"><span class="wb-visually-hidden">选择</span></th><th scope="col">职位</th><th scope="col">公司</th><th scope="col">城市 / 薪资</th><th scope="col">匹配</th><th scope="col">状态</th></tr></thead><tbody id="wb-jobs-rows"></tbody></table></div>
+                    <section id="wb-job-detail" class="wb-job-detail" aria-label="岗位要点" hidden></section>
+                    <div class="wb-inline-actions">
+                      <button type="button" id="wb-jobs-paste" class="button button-quiet button-small" aria-expanded="false" aria-controls="wb-jobs-entry">粘贴 JD</button>
+                      <button type="button" id="wb-jobs-json" class="button button-quiet button-small" aria-expanded="false" aria-controls="wb-jobs-entry">导入 JSON</button>
+                    </div>
+                    <div id="wb-jobs-entry" class="wb-inline-host" hidden></div>
+                  </div>
+                  <div id="wb-jobs-collect" class="wb-inline-host" role="tabpanel" aria-labelledby="wb-jobs-tab-collect" hidden></div>
+                  <footer class="wb-step-foot">
+                    <span class="wb-sub">选择岗位不会开始投递</span>
+                    <button type="button" id="wb-jobs-continue" class="button" disabled>用此岗位准备材料</button>
+                  </footer>
+                </section>
+                <section id="wb-home" aria-labelledby="wb-home-title" hidden>
+                  <div class="wb-heading"><h2 id="wb-home-title">工作总览</h2><button id="wb-refresh" type="button" class="button button-quiet">刷新</button></div>
+                  <section class="wb-next" aria-label="建议下一步"><span>下一步</span><h3 id="wb-next-title">正在读取本机工作区</h3><button id="wb-next" type="button" class="button" disabled>继续</button></section>
+                  <div id="wb-counts" class="wb-counts" aria-label="已有成果计数"></div>
+                  <section><h3>常用任务</h3><div id="wb-shortcuts" class="wb-shortcuts"></div></section>
+                  <div class="wb-home-columns"><section><h3>进行中的任务</h3><div id="wb-tasks"></div><h3>待你确认</h3><div id="wb-pending"></div></section><section><h3>最近成果</h3><div id="wb-results"></div></section></div>
+                  <p id="wb-setup-hint" class="wb-setup-hint" hidden></p>
+                </section>
+                <section id="wb-tools" aria-labelledby="wb-tools-title" hidden><h2 id="wb-tools-title">全部功能</h2><label for="wb-tool-filter">查找功能</label><input id="wb-tool-filter" type="search" placeholder="例如：导入、面经、简历"><div id="wb-tool-list"></div></section>
+                <section id="wb-application" aria-labelledby="wb-application-title" hidden><h2 id="wb-application-title">准备申请材料</h2><p id="wb-application-lede">选择目标岗位和已确认经历，助手会准备简历与招呼语草稿。</p><div id="wb-context" class="wb-context"><label>目标岗位<select id="wb-context-job"><option value="">选择岗位</option></select></label><label>经历材料<select id="wb-context-material"><option value="">选择已确认经历</option></select></label><label>简历版本<select id="wb-context-version"><option value="">暂不选择</option></select></label><label>面试会话<select id="wb-context-interview"><option value="">暂不选择</option></select></label></div><div class="wb-actions"><button id="wb-prepare" type="button" class="button"><span>准备简历与招呼语</span></button><button id="wb-add-experience" type="button" class="button button-quiet">补充经历</button><button id="wb-add-job" type="button" class="button button-quiet">录入岗位</button></div>
+                  <section id="wb-draft" class="wb-draft" aria-label="申请材料草稿" hidden>
+                    <div class="wb-draft-head">
+                      <div class="wb-tabs" role="tablist" aria-label="草稿类型">
+                        <button type="button" role="tab" class="wb-tab" id="wb-draft-tab-resume" data-wb-draft="resume" aria-selected="true">简历草稿</button>
+                        <button type="button" role="tab" class="wb-tab" id="wb-draft-tab-greeting" data-wb-draft="greeting" aria-selected="false">招呼语</button>
+                        <button type="button" role="tab" class="wb-tab" id="wb-draft-tab-sources" data-wb-draft="sources" aria-selected="false">资料依据</button>
+                      </div>
+                      <span id="wb-draft-state" class="wb-sub" aria-live="polite"></span>
+                    </div>
+                    <div id="wb-draft-host" class="wb-draft-host"></div>
+                    <div id="wb-draft-revise" class="wb-draft-revise" role="group" aria-label="针对选中内容修改" hidden>
+                      <span id="wb-draft-quote" class="wb-sub"></span>
+                      <button type="button" id="wb-draft-revise-button" class="button button-small">针对选中内容提修改</button>
+                    </div>
+                    <footer class="wb-step-foot">
+                      <span id="wb-draft-summary" class="wb-sub">修改通过对话完成，会保留事实来源</span>
+                      <button type="button" id="wb-draft-save" class="button button-quiet">保存为正式简历版本</button>
+                      <button type="button" id="wb-draft-review" class="button"><span>核对完成，去复核申请</span></button>
+                      <span class="wb-sub">尚未发送</span>
+                    </footer>
+                  </section>
+                  <section id="wb-resume-approval-slot" aria-label="简历保存复核"></section>
+                </section>
+                <section id="wb-review" class="wb-step-panel" aria-labelledby="wb-review-title" hidden>
+                  <div class="wb-heading"><div><h2 id="wb-review-title">核对本次发送</h2><p class="wb-sub">核对对象与实际文案后再确认；对方将看到这里显示的文案。</p></div></div>
+                  <div id="wb-review-host" class="wb-review-host"></div>
+                  <section id="wb-review-gate" class="wb-review-gate" aria-label="发送前确认" hidden>
+                    <label class="checkbox-label"><input type="checkbox" id="wb-review-checked"> 我已核对对象与内容</label>
+                    <label for="wb-review-phrase">确认短语</label>
+                    <input id="wb-review-phrase" type="text" autocomplete="off" spellcheck="false" maxlength="20" aria-describedby="wb-review-phrase-hint">
+                    <p id="wb-review-phrase-hint" class="wb-sub">请输入：确认发送</p>
+                    <button type="button" id="wb-review-back" class="button button-quiet">继续修改</button>
+                  </section>
+                </section>
+                <section id="wb-material" aria-label="经历与资料整理" hidden><div class="wb-heading"><h2>整理真实经历</h2><button id="wb-detailed-experience" type="button" class="button button-quiet">按经历类型填写</button></div><div id="wb-material-host"></div></section>
+                <section id="wb-knowledge" aria-labelledby="wb-knowledge-title" hidden><div class="wb-heading"><h2 id="wb-knowledge-title">项目知识库与证据</h2><button id="wb-knowledge-refresh" type="button" class="button button-quiet">刷新项目资料</button></div><p id="wb-knowledge-status" role="status"></p><div id="wb-knowledge-sources"></div><form id="wb-knowledge-form"><label for="wb-knowledge-project">检索范围</label><select id="wb-knowledge-project" required></select><label for="wb-knowledge-query">想了解项目的什么内容</label><input id="wb-knowledge-query" type="search" maxlength="1000" required placeholder="例如：登录校验、失败处理"><button id="wb-knowledge-search" type="submit" class="button">查找项目依据</button></form><section id="wb-knowledge-results" aria-live="polite"></section><section id="wb-knowledge-coverage"></section></section>
+                <section id="wb-notes" aria-labelledby="wb-notes-title" hidden>
+                  <h2 id="wb-notes-title">面经收藏与更新订阅</h2><p>收藏你提供的单条小红书笔记，或定期检查这条笔记的更新。</p>
+                  <form id="wb-note-form" class="form-grid"><div class="form-field full"><label for="wb-note-url">单条笔记链接</label><input id="wb-note-url" type="url" required maxlength="4096" placeholder="粘贴笔记分享链接"></div><div class="form-field"><label for="wb-note-hours">检查间隔（小时）</label><input id="wb-note-hours" type="number" min="1" max="168" value="24" required></div><div class="form-field"><label for="wb-note-keywords">关键词（可选，逗号分隔）</label><input id="wb-note-keywords" type="text" maxlength="500"></div><div class="form-actions full"><button id="wb-note-collect" type="submit" class="button">收藏这条面经</button><button id="wb-note-subscribe" type="button" class="button button-quiet">订阅更新</button></div></form>
+                  <p id="wb-note-status" role="status" aria-live="polite"></p><article id="wb-note-document" hidden></article><div class="wb-heading"><h3>我的订阅</h3><div class="wb-actions"><button id="wb-note-check" type="button" class="button button-quiet">检查更新</button><button id="wb-note-refresh" type="button" class="button button-quiet">刷新订阅与消息</button></div></div><div id="wb-note-subscriptions"></div><h3>面经消息</h3><div id="wb-note-inbox"></div><button id="wb-note-more" type="button" class="button button-quiet" hidden>加载更多消息</button>
+                </section>
+                <section id="wb-settings" aria-labelledby="wb-settings-title" hidden><h2 id="wb-settings-title">连接与必要配置</h2><section><h3>模型连接</h3><p id="wb-model-status" role="status"></p><p class="hint">工作台、Agent 和综合面试共用设置页中的 AI 接口，任务结束后自动应用更新。</p><button id="wb-model-settings" type="button" class="button">打开 AI 接口设置</button></section><section><h3>GitHub</h3><p>分析 GitHub 项目时再连接；手动整理经历无需 GitHub 账号。</p><button id="wb-connect-github" type="button" class="button button-quiet">打开 GitHub 连接</button></section><section><h3>招聘平台</h3><p id="wb-platform-status"></p><button id="wb-connect-platform" type="button" class="button button-quiet">打开采集与启动前检查</button></section><section><h3>工作台外观</h3><a href="./?workbench=legacy">使用原工作台</a><p class="hint">切换前请保存尚未提交的表单。</p></section></section>
+                <section id="wb-business-result" aria-label="业务处理结果" hidden></section>
+                <div id="wb-content-host"></div><div id="wb-result-host"></div>
+              </div>
+              <aside id="wb-assistant" class="wb-assistant" aria-label="任务对话"><div class="wb-heading"><div><h3>任务对话</h3><p class="wb-sub">工作区保留当前材料与进度；也可以在这里告诉助手下一步。</p></div></div><div id="wb-assistant-host"></div></aside>
+            </div>
+            </div>
+          </section>
+
+          <div id="wa-overview">
+          <div class="home-today" id="home-today">
+            <div class="sg-home-main">
+              <header class="home-head">
+                <p class="sg-home-day" id="sg-home-day" aria-hidden="true">18</p>
+                <div class="sg-home-datemeta">
+                  <h2 class="home-title" id="workbench-title">今天</h2>
+                  <p class="home-date" id="home-date"></p>
+                  <p class="sg-home-live"><span class="sg-live-dot" aria-hidden="true"></span><span id="sg-home-live-text">正在读取本地数据</span></p>
+                </div>
+              </header>
+              <p class="home-lede" id="home-lede" aria-live="polite">正在读取本地数据…</p>
+
+              <ul class="home-tasks" aria-label="今天要做的事">
+                <li class="home-task">
+                  <span class="home-task-label">待处理岗位<span class="sg-home-task-sub">采集后在这里判断去留</span></span>
+                  <span class="home-task-count" id="home-jobs-count">0 个</span>
+                  <button class="button button-small" type="button" id="home-jobs-action" data-view-link="queue">去确认</button>
+                </li>
+                <li class="home-task">
+                  <span class="home-task-label">待确认招呼语<span class="sg-home-task-sub">生成后发送前再核对</span></span>
+                  <span class="home-task-count" id="home-greetings-count">0 条</span>
+                  <button class="button button-small" type="button" id="home-greetings-action" data-view-link="queue">去发送</button>
+                </li>
+                <li class="home-task">
+                  <span class="home-task-label">待回复的 HR 消息<span class="sg-home-task-sub" id="home-replies-sub">平台会话看未读，本地邮件看意图</span></span>
+                  <span class="home-task-count" id="home-replies-count">0 封</span>
+                  <button class="button button-small" type="button" id="home-replies-action" data-view-link="mail">去回复</button>
+                </li>
+              </ul>
+
+              <p class="home-summary" id="home-send-summary">还没有发送记录。</p>
+
+              <details class="home-more" id="home-more">
+                <summary>这个工作台怎么用</summary>
+                <p>采集岗位，筛出合适的，生成招呼语，确认后发送。发送前一定会再问你一次，程序不会自己发。</p>
+                <p>先填好个人资料，评分和招呼语会更准。简历和模拟面试可以随时补。</p>
+                <p class="home-more-links">
+                  <button class="button button-quiet button-small" type="button" data-view-link="profile">填写个人资料</button>
+                  <button class="button button-quiet button-small" type="button" data-view-link="resume">整理简历</button>
+                  <button class="button button-quiet button-small" type="button" data-view-link="interview">练习面试</button>
+                  <button class="button button-quiet button-small" type="button" data-view-link="collect">采集新岗位</button>
+                </p>
+              </details>
+            </div>
+
+            <aside class="sg-home-side" aria-label="岗位流水线与最近动态">
+              <section class="sg-side-block" aria-labelledby="sg-pipe-title">
+                <div class="sg-side-head">
+                  <h3 id="sg-pipe-title">岗位流水线</h3>
+                  <span class="sg-side-meta" id="sg-pipe-total">共 0 个</span>
+                </div>
+                <ol class="sg-side-list" id="sg-pipe-list"></ol>
+              </section>
+              <section class="sg-side-block" aria-labelledby="sg-activity-title">
+                <div class="sg-side-head">
+                  <h3 id="sg-activity-title">最近动态</h3>
+                  <span class="sg-side-meta" id="sg-activity-count">最近 5 条</span>
+                </div>
+                <ol class="sg-side-list sg-activity-list" id="sg-home-activity"></ol>
+              </section>
+            </aside>
+          </div>
+        </div>
+        </section>
+
+        <section class="view" id="view-collect" data-view-panel="collect" aria-labelledby="collect-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="collect-title">采集岗位</h2>
+            <p class="view-lede">选平台、填关键词和城市，自动采集并按简历打分；不会替你发消息。</p>
+            <nav class="ui-hub-tabs" aria-label="岗位流水线">
+              <button class="ui-hub-tab is-active" type="button" data-view="collect" aria-current="page">1 采集</button>
+              <button class="ui-hub-tab" type="button" data-view="jobs">2 筛选</button>
+              <button class="ui-hub-tab" type="button" data-view="queue">3 通过</button>
+              <button class="ui-hub-tab" type="button" data-view="mail">4 回复</button>
+            </nav>
+          </header>
+
+          <div class="sg-collect-grid">
+            <div class="sg-collect-main">
+          <section class="panel offerpilot-panel" aria-labelledby="offerpilot-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="offerpilot-title">岗位采集</h3>
+              </div>
+              <div class="offerpilot-head-actions">
+                <span class="badge badge-neutral" id="offerpilot-connection">未检测</span>
+                <button class="button button-quiet button-small" type="button" id="offerpilot-refresh">重新检测</button>
+              </div>
+            </div>
+
+            <div class="collect-criteria-line" aria-labelledby="collect-criteria-title">
+              <strong id="collect-criteria-title">个人资料偏好</strong>
+              <span id="collect-criteria"></span>
+              <button class="button button-quiet button-small" type="button" id="collect-criteria-edit" data-view-link="profile">去修改</button>
+            </div>
+            <p class="notice notice-accent" id="collect-criteria-hint" hidden></p>
+
+            <form class="offerpilot-form collect-form" id="offerpilot-form">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="offerpilot-mode">做什么</label>
+                  <select id="offerpilot-mode">
+                    <option value="full" selected>采集 + 打分 + 筛选（推荐）</option>
+                    <option value="collect">只采集</option>
+                    <option value="monitor">只监控 HR 回复</option>
+                  </select>
+                </div>
+                <div class="form-field" data-collect-search>
+                  <label for="collect-platform">平台</label>
+                  <select id="collect-platform">
+                    <option value="boss" selected>Boss直聘</option>
+                    <option value="zhilian">智联招聘</option>
+                    <option value="51job">前程无忧</option>
+                    <option value="liepin">猎聘</option>
+                  </select>
+                  <p class="hint" id="collect-platform-hint"></p>
+                </div>
+                <div class="form-field" data-collect-search>
+                  <label for="collect-keywords">关键词（逗号分隔）</label>
+                  <input id="collect-keywords" type="text" autocomplete="off" placeholder="产品经理, AI产品经理">
+                </div>
+                <div class="form-field" data-collect-search>
+                  <label for="collect-cities">城市（逗号分隔）</label>
+                  <input id="collect-cities" type="text" autocomplete="off" placeholder="北京">
+                </div>
+                <div class="form-field" data-collect-search data-collect-score>
+                  <label for="collect-min-score">合格线（满分 100）</label>
+                  <input id="collect-min-score" type="number" min="0" max="100" step="5" value="60" inputmode="numeric">
+                  <p class="hint" id="collect-min-score-hint">低于合格线的岗位不会自动通过，仍可在「筛选」里手动加入。</p>
+                </div>
+              </div>
+              <details class="offerpilot-details collect-score-details" data-collect-search>
+                <summary>怎么打分</summary>
+                <p class="hint">按你的简历和岗位 JD 逐项打分，满分 100：核心职责 30、项目成果 25、技能工具 15、职级复杂度 10、地点安排 10、薪资偏好 10。必备条件明确不满足、岗位已关闭、疑似高风险、城市不符、30 天内重复投过的岗位，不论分数都不会自动通过。</p>
+              </details>
+              <div class="collect-resume resume-dropzone" id="collect-resume-drop" data-collect-search role="group" aria-label="拖入评分简历">
+                <div class="collect-resume-main">
+                  <strong>评分简历</strong>
+                  <p id="collect-resume-status">尚未读取简历状态。</p>
+                  <p class="resume-drop-status" aria-live="polite"></p>
+                </div>
+                <div class="collect-resume-actions">
+                  <input disabled type="file" id="collect-resume-file" accept=".md,.docx,.pdf" hidden>
+                  <button class="button button-quiet button-small" type="button" id="collect-resume-upload">上传简历</button>
+                </div>
+              <p class="resume-drop-status" aria-live="polite"></p></div>
+              <details class="offerpilot-details collect-advanced" data-collect-search>
+                <summary>高级设置</summary>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="collect-pages">每个关键词最多翻几页（1–10）</label>
+                    <input id="collect-pages" type="number" min="1" max="10" step="1" value="1" inputmode="numeric">
+                    <p class="hint collect-pages-hint" id="collect-pages-hint">从第 1 页开始，已抓过的岗位自动跳过；想要更多新岗位就多翻几页。</p>
+                  </div>
+                  <div class="form-field">
+                    <label for="collect-pace">节奏</label>
+                    <select id="collect-pace">
+                      <option value="cautious" selected>稳健（推荐）：等待 6–15 秒</option>
+                      <option value="standard">标准：等待 3–7.5 秒</option>
+                      <option value="fast">快速：等待 2–5 秒</option>
+                    </select>
+                  </div>
+                </div>
+              </details>
+              <label class="checkbox-label" hidden><input type="checkbox" id="collect-auto-score"> 采集后自动评分</label>
+              <div class="collect-summary" id="collect-summary" aria-live="polite"></div>
+            </form>
+            <div class="action-result" id="offerpilot-result" hidden></div>
+
+            <section class="offerpilot-card" aria-labelledby="offerpilot-task-title">
+              <h4 id="offerpilot-task-title">任务状态</h4>
+              <div id="offerpilot-task"><p class="hint">尚无任务回报。</p></div>
+              <p class="notice" id="offerpilot-error" hidden></p>
+            </section>
+
+            <section class="offerpilot-jobs" aria-labelledby="offerpilot-jobs-title">
+              <div class="panel-head">
+                <div>
+                  <h4 id="offerpilot-jobs-title">采集结果</h4>
+                  <p class="panel-note">任务结束后自动进入岗位池；评分达标的岗位会进入「通过」。</p>
+                </div>
+                <p class="panel-count" id="offerpilot-jobs-count">尚未读取</p>
+              </div>
+              <div class="offerpilot-jobs-actions">
+                <button class="button button-quiet button-small" type="button" id="offerpilot-import">导入全部到岗位池</button>
+                <button class="button button-quiet button-small" type="button" id="offerpilot-open-jobs">去岗位池挑选</button>
+              </div>
+              <details class="offerpilot-details">
+                <summary>查看明细</summary>
+                <div id="offerpilot-jobs-table"></div>
+              </details>
+            </section>
+
+            <details class="offerpilot-details">
+              <summary>连接与偏好详情</summary>
+              <dl class="integration-meta" id="offerpilot-state"></dl>
+            </details>
+          </section>
+            </div>
+            <aside class="sg-collect-rail" aria-label="启动前检查与启动">
+              <section class="panel sg-preflight-card" aria-labelledby="collect-check-title">
+                <div class="panel-head">
+                  <div>
+                    <h4 id="collect-check-title">启动前检查</h4>
+                    <p class="panel-note">有问题会阻止启动。</p>
+                  </div>
+                </div>
+                <div class="collect-checks" id="collect-checks"><p class="hint">填好条件后自动检查。</p></div>
+                <div class="sg-preflight-actions">
+                  <label class="checkbox-label"><input type="checkbox" id="offerpilot-risk" checked> 我知道自动化操作可能导致账号被平台限制</label>
+                  <label class="checkbox-label"><input type="checkbox" id="offerpilot-confirm"> 确认启动</label>
+                  <div class="form-actions">
+                    <button class="button button-quiet" type="button" id="collect-preflight">检查环境</button>
+                    <button class="button" type="submit" id="offerpilot-start" form="offerpilot-form" disabled aria-describedby="offerpilot-start-reason">开始采集</button>
+                  </div>
+                  <p class="hint offerpilot-start-reason sg-disabled-reason" id="offerpilot-start-reason" aria-live="polite"></p>
+                </div>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view agent-view" id="view-agent" data-view-panel="agent" aria-labelledby="agent-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="agent-title">对话助理</h2>
+            <p class="view-lede">用对话完成个人资料确认、简历生成与岗位沟通。每一步写入前都会先请你确认。</p>
+          </header>
+          <section id="wa-panel" class="wa-workspace" aria-label="Agent 对话工作台">
+            <aside class="wa-sessions" aria-label="求职目标会话">
+              <div class="wa-section-head"><h3>会话</h3><button type="button" id="wa-new" class="button button-quiet button-small" aria-label="新建求职目标">＋ 新建</button></div>
+              <div id="wa-session-list"></div>
+              <div class="wa-session-footer"><span class="wa-local-dot" aria-hidden="true"></span>本机工作区</div>
+            </aside>
+            <div class="wa-conversation">
+              <div class="wa-section-head"><h3 id="wa-title">新的求职目标</h3><span id="wa-status" role="status" aria-live="polite">准备开始</span></div>
+              <p id="wa-notice" class="wa-notice" role="status"></p>
+              <details id="wa-note-inbox" class="wa-note-inbox" hidden>
+                <summary><span id="wa-note-count" role="status" aria-atomic="true">面经消息</span></summary>
+                <p>收藏和订阅用户给出的单条链接；应用运行时检查更新，遇到登录或验证会暂停。</p>
+                <button type="button" id="wa-note-help" class="button button-quiet button-small">面经怎么用</button>
+                <button type="button" id="wa-note-check" class="button button-quiet button-small">检查更新</button>
+                <p id="wa-note-status" role="status"></p>
+                <div id="wa-note-messages"></div>
+              </details>
+              <div class="wa-thread">
+                <div id="wa-thread-scroll" class="wa-thread-scroll">
+                  <div id="wa-messages" class="wa-messages" role="log" aria-live="polite" aria-relevant="additions text" aria-label="对话记录"></div>
+                  <section id="wa-recommendations" class="wa-recommendations" aria-label="推荐岗位"></section>
+                  <details id="wa-process" class="wa-process"><summary>执行过程 <span id="wa-event-count"></span></summary><ol id="wa-events"></ol></details>
+                  <div id="wa-guidance" class="wa-guidance" aria-label="下一步建议" hidden></div>
+                </div>
+                <button type="button" id="wa-jump" class="button button-quiet button-small wa-jump" hidden>回到最新 ↓</button>
+              </div>
+              <div id="wa-activity" class="wa-activity" role="status" hidden><span class="wa-quiet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="wa-activity-label">正在处理</span></div>
+              <div id="wa-gui-sync" class="wa-gui-sync" role="status" hidden></div>
+              <div id="wa-approval" class="wa-approval" hidden></div>
+              <section id="wa-material-progress" class="wa-material-progress" aria-label="材料整理进度" hidden>
+                <strong id="wa-material-heading"></strong>
+                <p id="wa-material-status" class="wa-notice" role="status" aria-live="polite"></p>
+                <ol id="wa-material-steps" class="wa-material-steps" aria-label="整理阶段"></ol>
+                <div class="wa-composer-actions"><button type="button" id="wa-view-material" class="button button-quiet button-small" hidden>查看整理结果</button><button type="button" id="wa-retry-material" class="button button-quiet button-small" hidden>重新整理原材料</button></div>
+              </section>
+              <div id="wa-inline-material">
+                <details id="wa-inline-material-review"><summary>材料复核</summary></details>
+              </div>
+              <form id="wa-form" class="wa-composer">
+                <div id="wa-context" class="wa-context"></div>
+                <label for="wa-input" class="wa-input-label">发送给 OfferPilot</label>
+                <textarea id="wa-input" rows="2" maxlength="12000" placeholder="描述求职目标，或继续完善你的草稿…"></textarea>
+                <div class="wa-composer-actions"><button type="button" id="wa-toggle-material" class="button button-quiet button-small" aria-expanded="false" aria-controls="wa-material-form">材料</button><button type="button" id="wa-show-results" class="button button-quiet button-small">草稿与结果</button><span class="wa-key-hint">Shift + Enter 换行</span><button type="button" id="wa-stop" class="button button-quiet button-small" disabled hidden>停止</button><button type="submit" id="wa-send" class="button button-small" aria-label="发送消息">发送</button></div>
+              </form>
+              <form id="wa-material-form" class="wa-material-form" hidden>
+                <h4>补充材料</h4>
+                <p id="wa-material-target" class="wa-notice"></p>
+                <p class="wa-notice">项目整理会生成背景、岗位匹配方向和带原文依据的核心贡献。核对并保存到经历库后，再按具体岗位生成简历和招呼语。</p>
+                <label for="wa-existing-material">已确认材料</label><select id="wa-existing-material"><option value="">选择已有项目或经历</option></select>
+                <button type="button" id="wa-use-material" class="button button-quiet button-small">直接用于申请草稿</button>
+                <label for="wa-attachment-kind">整理方式</label><select id="wa-attachment-kind"><option value="experience">项目或经历材料</option><option value="profile">简历提取为个人资料</option></select>
+                <label for="wa-material-name">经历名称 / 姓名</label><input id="wa-material-name" maxlength="120">
+                <label for="wa-material-role">目标岗位</label><input id="wa-material-role" maxlength="200" placeholder="例如：后端开发">
+                <label for="wa-material-text">新材料原文（选填）</label><textarea id="wa-material-text" rows="5" maxlength="20000" placeholder="粘贴新原文或上传文件；均为空时，重新整理上方选中的已确认材料。"></textarea>
+                <label for="wa-material-file">本地文件（最大 5 MB）</label><input disabled id="wa-material-file" type="file" accept=".txt,.md,.pdf,.docx">
+                <label class="wa-check"><input id="wa-material-consent" type="checkbox">同意将去除联系方式后的专业材料交给模型整理，整理结果仍需我核对。</label>
+                <div class="wa-composer-actions"><button type="button" id="wa-open-github" class="button button-quiet button-small">连接 GitHub / 选择项目</button><button type="submit" id="wa-upload" class="button button-small">整理并预览</button></div>
+              </form>
+            </div>
+            <aside id="wa-results" class="wa-results" aria-label="任务结果" hidden>
+              <div class="wa-section-head"><h3>任务结果</h3><button type="button" id="wa-close-results" class="button button-quiet button-small">收起</button></div>
+              <label for="wa-artifact">整理结果与草稿修订</label><select id="wa-artifact"></select>
+              <section id="wa-material-result" hidden><div id="wa-material-document" class="wa-document"></div><div id="wa-material-approval-slot"></div></section>
+              <div id="wa-document" class="wa-document"></div>
+              <div id="wa-artifact-details">
+              <details><summary>修改差异</summary><pre id="wa-diff"></pre></details>
+              <details><summary>事实来源与复核</summary><div id="wa-sources"></div></details>
+              </div>
+              <div id="wa-result-actions" class="wa-result-actions"><button type="button" id="wa-save" class="button button-small">保存正式版本</button><button type="button" id="wa-copy" class="button button-quiet button-small">复制草稿</button><button type="button" id="wa-delivery" class="button button-quiet button-small">去发送复核</button></div>
+              <div id="wa-versions"></div>
+            </aside>
+          </section>
+        </section>
+
+        <section class="view" id="view-jobs" data-view-panel="jobs" aria-labelledby="jobs-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="jobs-title">筛选</h2>
+            <p class="view-lede">采集到的岗位会按要求和你的简历自动评分，达标的直接进入「3 通过」，这里只留还没通过的。不达标的岗位可以点「手动加入」自己判断；收费、培训贷、保就业等高风险岗位不能加入。</p>
+            <nav class="ui-hub-tabs" aria-label="岗位流水线">
+              <button class="ui-hub-tab" type="button" data-view="collect">1 采集</button>
+              <button class="ui-hub-tab is-active" type="button" data-view="jobs" aria-current="page">2 筛选</button>
+              <button class="ui-hub-tab" type="button" data-view="queue">3 通过</button>
+              <button class="ui-hub-tab" type="button" data-view="mail">4 回复</button>
+            </nav>
+          </header>
+          <p class="notice notice-accent" id="jobs-empty-hint">还没有岗位？先到 <button class="ui-link-button" type="button" data-view-link="collect">采集岗位</button> 按关键词采集，或在下方手动录入 JD。</p>
+          <p class="notice notice-accent" id="jobs-filter-empty-hint" hidden>当前筛选下没有岗位；可以调整上方的周期、渠道或状态筛选，或在下方粘贴 JD / 导入岗位 JSON。</p>
+
+          <section class="panel" aria-labelledby="jobs-table-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="jobs-table-title">岗位表</h3>
+              </div>
+              <p class="panel-count" id="jobs-count">显示 0 条</p>
+            </div>
+            <div class="action-result" id="jobs-action-result" hidden></div>
+            <div class="jobs-bulk-bar jobs-filter-bar">
+              <div class="jobs-filter-group jobs-filter-select">
+                <label class="checkbox-label"><input type="checkbox" id="jobs-select-all" aria-label="全选当前列表"> 全选当前列表</label>
+                <span class="panel-count jobs-selection-count" id="jobs-selection-count">已选 0 条</span>
+              </div>
+              <div class="jobs-filter-group jobs-filter-override">
+                <label class="jobs-override-reason-label" for="jobs-override-reason">手动加入时的原因</label>
+                <select class="jobs-override-reason" id="jobs-override-reason" aria-label="手动加入时的原因">
+                  <option value="值得沟通，人工判断">值得沟通，人工判断</option>
+                  <option value="有内推或熟人渠道">有内推或熟人渠道</option>
+                  <option value="公司或岗位我已了解">公司或岗位我已了解</option>
+                </select>
+              </div>
+              <div class="jobs-filter-group jobs-filter-actions">
+                <button class="button button-small" type="button" id="jobs-bulk-enqueue" disabled>加入审批队列</button>
+                <button class="button button-small button-danger jobs-delete-button" type="button" id="jobs-bulk-delete" disabled>删除所选</button>
+              </div>
+            </div>
+            <div id="jobs-table"></div>
+          </section>
+
+          <section class="panel jobs-dossier" id="jobs-dossier" hidden aria-labelledby="jobs-dossier-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="jobs-dossier-title">岗位详情</h3>
+                <p class="panel-note" id="jobs-dossier-sub">岗位原文、三项匹配结果和核对材料；缺失的项显示为未知。</p>
+              </div>
+              <button class="button button-quiet button-small" type="button" id="jobs-dossier-close">收起</button>
+            </div>
+            <div id="jobs-dossier-body"></div>
+          </section>
+
+          <details class="panel jobs-manual-entry">
+            <summary>手动录入 / 导入岗位</summary>
+          <div class="two-col">
+            <section class="panel" aria-labelledby="jd-entry-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="jd-entry-title">录入 JD</h3>
+                  <p class="panel-note">粘贴岗位描述后按本地规则解析；评分可以留空。</p>
+                </div>
+              </div>
+              <form class="form-grid" id="jd-form">
+                <div class="form-field full">
+                  <label for="jd-text">JD 原文</label>
+                  <textarea id="jd-text" rows="7" placeholder="粘贴岗位描述，建议保留「公司：」「岗位：」「城市：」「薪资：」等行。"></textarea>
+                </div>
+                <div class="form-field">
+                  <label for="jd-channel">渠道</label>
+                  <input id="jd-channel" type="text" value="manual_paste" autocomplete="off" spellcheck="false">
+                </div>
+                <div class="form-field full form-actions">
+                  <button class="button" type="submit" id="jd-submit">解析并录入</button>
+                  <p class="hint">只解析文本；重复的公司、岗位、城市、渠道会被拒绝。</p>
+                </div>
+              </form>
+              <div class="action-result" id="jd-result" hidden></div>
+            </section>
+
+            <details class="panel advanced-panel">
+              <summary>高级：导入岗位 JSON</summary>
+              <div class="panel-head">
+                <div>
+                  <h3 id="import-title">导入岗位 JSON</h3>
+                  <p class="panel-note">只读取你粘贴的导出 JSON，不登录、不抓取。</p>
+                </div>
+              </div>
+              <form class="form-grid" id="import-form">
+                <div class="form-field full">
+                  <label for="import-json">JSON 内容</label>
+                  <textarea id="import-json" rows="10" placeholder='{"jobs": [{"company": "…", "title": "…", "city": "…"}]}' spellcheck="false"></textarea>
+                </div>
+                <div class="form-field full form-actions">
+                  <button class="button" type="submit" id="import-submit">导入岗位</button>
+                  <p class="hint">重复的岗位会自动跳过；有问题时会用中文提示。</p>
+                </div>
+              </form>
+              <div class="action-result" id="import-result" hidden></div>
+            </details>
+          </div>
+          </details>
+
+        </section>
+
+        <section class="view" id="view-queue" data-view-panel="queue" aria-labelledby="queue-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="queue-title">已通过</h2>
+            <p class="view-lede">评分达标的岗位自动通过；手动加入的先在「待你确认」里通过。「已通过」只表示你同意联系，不代表已经投递；今日安排显示每天联系的顺序，超出额度的顺延。</p>
+            <nav class="ui-hub-tabs" aria-label="岗位流水线">
+              <button class="ui-hub-tab" type="button" data-view="collect">1 采集</button>
+              <button class="ui-hub-tab" type="button" data-view="jobs">2 筛选</button>
+              <button class="ui-hub-tab is-active" type="button" data-view="queue" aria-current="page">3 通过</button>
+              <button class="ui-hub-tab" type="button" data-view="mail">4 回复</button>
+            </nav>
+          </header>
+          <p class="notice notice-accent" id="queue-policy">生成招呼语后会自动弹出核对窗口；只有你在窗口里确认后才会发出。</p>
+          <div id="wa-handoff-slot" class="wa-handoff-slot"></div>
+          <p class="notice" id="queue-pipeline-status" hidden></p>
+
+          <section class="panel" id="queue-pending-panel" aria-labelledby="pending-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="pending-title">待你确认</h3>
+              </div>
+              <p class="panel-count" id="queue-pending-count">0 条待确认</p>
+            </div>
+            <div class="queue-toolbar">
+              <label class="checkbox-label"><input type="checkbox" id="queue-select-all" aria-label="全选待确认"> 全选待确认</label>
+            </div>
+            <div id="queue-pending-table"></div>
+            <div class="queue-toolbar sg-bulk-bar" id="queue-pending-actions">
+              <span class="panel-count sg-bulk-count" id="queue-selection-count">已选 0 条</span>
+              <button class="button button-small" type="button" id="queue-confirm-button" disabled>通过所选</button>
+              <button class="button button-small button-quiet" type="button" id="queue-pending-delete" disabled>删除所选</button>
+              <span class="sg-disabled-reason">勾选岗位后可批量通过。</span>
+            </div>
+          </section>
+
+          <section class="panel queue-review" id="queue-review" hidden aria-labelledby="queue-review-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="queue-review-title">人工核对</h3>
+                <p class="panel-note" id="queue-review-sub">逐条核对岗位要求与项目证据；通过和发送仍用上面的按钮，这里只看不改。</p>
+              </div>
+              <button class="button button-quiet button-small" type="button" id="queue-review-close">收起</button>
+            </div>
+            <div id="queue-review-body"></div>
+          </section>
+
+          <section class="panel" aria-labelledby="approved-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="approved-title">已通过，可以联系</h3>
+              </div>
+              <p class="panel-count" id="queue-approved-count">0 条已确认</p>
+            </div>
+            <div class="queue-toolbar">
+              <label class="checkbox-label"><input type="checkbox" id="queue-approved-select-all" aria-label="全选已确认"> 全选已确认</label>
+            </div>
+            <div id="queue-approved-table"></div>
+            <div class="queue-toolbar sg-bulk-bar" id="queue-approved-actions">
+              <span class="panel-count sg-bulk-count" id="queue-approved-selection-count">已选 0 条</span>
+              <button class="button button-small" type="button" id="queue-generate-greetings" disabled>生成招呼语</button>
+              <button class="button button-small" type="button" id="queue-send-greetings" disabled>查看并发送</button>
+              <button class="button button-small button-quiet" type="button" id="queue-approved-delete" disabled>删除所选</button>
+              <span class="sg-disabled-reason">勾选已通过岗位后可生成或查看招呼语。</span>
+            </div>
+            <div id="queue-greeting-status" class="notice" role="status" aria-live="polite" hidden></div>
+            <div class="queue-greetings" id="queue-greetings"></div>
+            <div class="queue-delivery-panel queue-delivery-modal" id="queue-delivery-panel" hidden>
+              <div class="queue-modal" role="dialog" aria-modal="true" aria-labelledby="queue-delivery-title" aria-describedby="queue-delivery-summary">
+                <div class="queue-delivery-head">
+                  <h3 id="queue-delivery-title">核对招呼语并发送</h3>
+                  <button class="button button-quiet button-small" type="button" id="queue-delivery-cancel">取消</button>
+                </div>
+                <p class="queue-delivery-summary" id="queue-delivery-summary"></p>
+                <p class="sg-queue-delivery-platform" id="sg-queue-delivery-platform"></p>
+                <ul class="queue-delivery-list" id="queue-delivery-list"></ul>
+                <p class="queue-modal-progress" id="queue-delivery-progress" role="status" aria-live="polite"></p>
+                <label class="checkbox-label"><input type="checkbox" id="queue-delivery-risk" checked> 我知道自动化操作可能导致账号被平台限制</label>
+                <div class="queue-delivery-actions">
+                  <button class="button" type="button" id="queue-delivery-start" disabled>确认发送本批 0 条</button>
+                </div>
+                <p class="hint">全天都可发送；每天有上限，中间会随机停顿；遇到验证码或限流会立即停止。</p>
+              </div>
+            </div>
+            <div class="queue-delivery-results" id="queue-delivery-results"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-mail" data-view-panel="mail" aria-labelledby="mail-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="mail-title">HR 回复</h2>
+            <p class="view-lede">Boss直聘、智联、猎聘的 HR 消息汇总成一个收件箱；读过的会话存在本机，只有新消息才会重新读取。</p>
+            <nav class="ui-hub-tabs" aria-label="岗位流水线">
+              <button class="ui-hub-tab" type="button" data-view="collect">1 采集</button>
+              <button class="ui-hub-tab" type="button" data-view="jobs">2 筛选</button>
+              <button class="ui-hub-tab" type="button" data-view="queue">3 通过</button>
+              <button class="ui-hub-tab is-active" type="button" data-view="mail" aria-current="page">4 回复</button>
+            </nav>
+          </header>
+
+          <section class="panel hr-panel" id="hr-conversations-panel" aria-labelledby="hr-panel-title">
+            <header class="hr-topbar">
+              <div class="hr-topbar-title">
+                <h3 id="hr-panel-title">HR 会话</h3>
+                <p class="hr-topbar-note">读取在后台静默进行，不打断你；回复一次一条，发送前需确认。</p>
+              </div>
+              <div class="hr-topbar-actions">
+                <p class="hr-sync" id="hr-sync-status" role="status" aria-live="polite" data-state="idle">
+                  <span class="hr-sync-dot" aria-hidden="true"></span>
+                  <span id="hr-sync-text">尚未同步</span>
+                </p>
+                <button class="button button-quiet button-small" type="button" id="hr-refresh">刷新会话</button>
+              </div>
+            </header>
+            <div class="notice hr-notice" id="hr-status" role="status" aria-live="polite" hidden></div>
+            <div class="hr-layout" id="hr-layout">
+              <aside class="hr-sidebar" aria-label="HR 会话列表">
+                <div class="hr-sidebar-head">
+                  <p class="hr-sidebar-title">会话</p>
+                  <p class="hr-count" id="hr-conversation-count">0 个会话</p>
+                </div>
+                <input class="hr-search" id="hr-search" type="search" placeholder="搜索公司、HR 或消息" aria-label="搜索 HR 会话" autocomplete="off">
+                <label class="hr-platform-filter" for="hr-platform">平台
+                  <select id="hr-platform" aria-label="按平台筛选会话">
+                    <option value="all">全部平台</option>
+                    <option value="boss">Boss直聘</option>
+                    <option value="zhilian">智联招聘</option>
+                    <option value="liepin">猎聘</option>
+                  </select>
+                </label>
+                <div class="hr-filters" role="group" aria-label="会话筛选">
+                  <button class="hr-filter is-active" type="button" id="hr-filter-all" data-hr-filter="all" aria-pressed="true">全部</button>
+                  <button class="hr-filter" type="button" id="hr-filter-unread" data-hr-filter="unread" aria-pressed="false">未读</button>
+                  <button class="hr-filter" type="button" id="hr-filter-replied" data-hr-filter="replied" aria-pressed="false">有 HR 回复</button>
+                </div>
+                <div class="hr-platform-status" id="hr-platform-status" role="group" aria-label="各平台同步状态"></div>
+                <div class="hr-platform-errors" id="hr-platform-errors" role="status" aria-live="polite" hidden></div>
+                <div class="hr-conversation-list" id="hr-conversation-list"></div>
+              </aside>
+              <section class="hr-thread" id="hr-thread" aria-label="当前 HR 会话">
+                <div class="hr-thread-head">
+                  <button class="hr-mobile-back" type="button" id="hr-mobile-back">← 会话列表</button>
+                  <span class="hr-avatar" id="hr-detail-avatar" aria-hidden="true">HR</span>
+                  <div class="hr-thread-title">
+                    <h4 id="hr-detail-title">选择一个 HR 会话</h4>
+                    <p class="hr-thread-meta" id="hr-detail-meta"></p>
+                  </div>
+                  <div class="hr-thread-job" id="hr-detail-job"></div>
+                </div>
+                <div class="hr-messages" id="hr-messages" aria-live="polite"></div>
+                <form class="hr-composer" id="hr-reply-form">
+                  <p class="hr-block-reason sg-disabled-reason" id="hr-reply-block-reason" hidden></p>
+                  <label class="hr-composer-label" for="hr-reply-input">回复</label>
+                  <textarea id="hr-reply-input" rows="3" aria-label="回复内容" placeholder="输入回复内容；发送前会再确认一次。" disabled></textarea>
+                  <div class="hr-composer-actions">
+                    <button class="button button-quiet button-small hr-open-platform" type="button" id="hr-open-platform" hidden>去平台回复</button>
+                    <span class="hr-key-hint" id="hr-key-hint">Ctrl / ⌘ + Enter 打开确认</span>
+                    <span class="hr-draft-count" id="hr-draft-count">0 字</span>
+                    <button class="button" type="submit" id="hr-reply-send" disabled>发送</button>
+                  </div>
+                </form>
+              </section>
+            </div>
+            <div class="hr-reply-modal" id="hr-reply-confirm-panel" hidden>
+              <div class="hr-reply-dialog" id="hr-reply-dialog" role="dialog" aria-modal="true" aria-labelledby="hr-reply-dialog-title" aria-describedby="hr-reply-who">
+                <div class="hr-reply-head">
+                  <h3 id="hr-reply-dialog-title">确认发送这条回复</h3>
+                  <button class="button button-quiet button-small" type="button" id="hr-reply-modal-cancel">取消</button>
+                </div>
+                <p class="hr-reply-who" id="hr-reply-who"></p>
+                <p class="sg-hr-reply-platform" id="sg-hr-reply-platform"></p>
+                <p class="hr-reply-text" id="hr-reply-modal-text"></p>
+                <p class="hr-reply-progress" id="hr-reply-modal-progress" role="status" aria-live="polite"></p>
+                <label class="checkbox-label"><input type="checkbox" id="hr-reply-modal-risk" checked> 我知道自动化操作可能导致账号被平台限制</label>
+                <div class="hr-reply-actions">
+                  <button class="button" type="button" id="hr-reply-confirm" disabled>确认发送这条回复</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <details class="mail-offline">
+            <summary class="mail-offline-summary">离线邮件解析（可选）</summary>
+            <p class="panel-note mail-offline-note">手动粘贴邮件内容做离线解析，不连接真实邮箱；日常回复用上方会话即可。</p>
+
+            <section class="panel" aria-labelledby="mail-parse-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="mail-parse-title">解析邮件</h3>
+                  <p class="panel-note">主题和正文只当普通文本展示；缺失的字段留空，不猜测。</p>
+                </div>
+              </div>
+              <form class="form-grid" id="mail-form">
+                <div class="form-field full">
+                  <label for="mail-subject">主题</label>
+                  <input id="mail-subject" type="text" autocomplete="off" placeholder="面试邀请 / 笔试通知 / 录用通知">
+                </div>
+                <div class="form-field full">
+                  <label for="mail-body">正文</label>
+                  <textarea id="mail-body" rows="7" placeholder="粘贴邮件正文；若有明确时间，可生成 .ics。"></textarea>
+                </div>
+                <div class="form-field">
+                  <label for="mail-from">发件人</label>
+                  <input id="mail-from" type="text" autocomplete="off" placeholder="hr@example.invalid">
+                </div>
+                <div class="form-field">
+                  <label for="mail-date">日期</label>
+                  <input id="mail-date" type="date">
+                </div>
+                <div class="form-field full">
+                  <label for="mail-message-id">Message-ID（邮件编号，可选）</label>
+                  <input id="mail-message-id" type="text" autocomplete="off" spellcheck="false" placeholder="<id@example.invalid>">
+                </div>
+                <div class="form-field full form-actions">
+                  <button class="button" type="submit" id="mail-submit">解析邮件</button>
+                  <p class="hint">相同 Message-ID 会提示重复，不覆盖原记录。</p>
+                </div>
+              </form>
+              <div class="action-result" id="mail-result" hidden></div>
+            </section>
+
+            <section class="panel" aria-labelledby="mail-list-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="mail-list-title">已解析邮件</h3>
+                  <p class="panel-note">只有邮件里写明具体时间的才能生成日历文件；不猜测日期。</p>
+                </div>
+              </div>
+              <div id="mail-action-result"></div>
+              <div id="mail-list"></div>
+            </section>
+          </details>
+        </section>
+
+        <section class="view" id="view-profile" data-view-panel="profile" aria-labelledby="profile-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="profile-title">个人资料</h2>
+            <p class="view-lede">填写后用于生成招呼语、模拟面试和定制简历；只保存在本机。</p>
+            <details class="sg-help">
+              <summary>这页怎么用</summary>
+              <p>这里填写的基本信息、求职偏好、教育/工作/项目经历和技能，会用于生成招呼语、模拟面试和定制简历。保存后只写在本机，联系方式不会进入草稿。左侧分节标出每节的必填是否已完成，点一节可以跳到对应位置。</p>
+            </details>
+          </header>
+
+          <section class="panel" aria-labelledby="profile-form-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="profile-form-title">资料编辑</h3>
+                <p class="panel-note">只保存在本机。带 <strong>必填</strong> 的字段会影响后续流程：缺一项，「采集」「完整流程」都无法启动。输入框里的灰字只是格式示例；已保存的资料会直接显示在框里，来自简历的值会标「来自简历」。</p>
+              </div>
+              <div class="profile-head-actions">
+                <button class="button button-quiet button-small" type="button" id="profile-import">从本地简历导入</button>
+                <input disabled id="profile-import-file" type="file" accept=".pdf,.docx,.md,.txt,.png,.jpg,.jpeg,.webp" aria-label="选择本地简历文件" hidden>
+                <span class="badge badge-neutral" id="profile-completeness-badge">未填写</span>
+              </div>
+            </div>
+
+            <div class="profile-meter" id="profile-meter" aria-live="polite"></div>
+            <div class="notice notice-accent profile-draft-banner" id="profile-draft-banner" role="status" hidden></div>
+            <div class="action-result" id="profile-result" hidden></div>
+            <div class="sg-profile-layout">
+              <nav class="sg-profile-nav" aria-label="资料分节">
+                <p class="sg-profile-nav-title">资料分节</p>
+                <div id="sg-profile-nav-list"></div>
+                <p class="sg-profile-nav-note">「✓」表示该节的必填项已完成；保存后更新。</p>
+              </nav>
+              <div class="sg-profile-body">
+
+            <div class="resume-dropzone" id="profile-resume-drop" role="button" tabindex="0" aria-label="拖入简历或点击选择文件">
+              <strong>将简历拖到这里，或点击选择文件</strong>
+              <p class="panel-note">支持 PDF、DOCX、Markdown、TXT 和 PNG/JPG 图片，最大 5 MB。文字在本机读取，全文交由已配置的 Agent 解析；扫描件、乱码 PDF 和图片会先用模型读图转写成文字，请重点核对。</p>
+              <p class="resume-drop-status" aria-live="polite"></p>
+            </div>
+            <div class="action-result profile-import-status" id="profile-import-status" hidden></div>
+            <details id="profile-import-preview" hidden>
+              <summary>简历原文</summary>
+              <p class="hint">按空行分段；解析失败时也可以逐段复制，粘进下方表单，不用从零手输。</p>
+              <div class="profile-import-paragraphs" id="profile-import-paragraphs"></div>
+              <pre id="profile-import-text" class="profile-import-text"></pre>
+            </details>
+            <div class="notice notice-accent profile-cv-suggest" id="profile-cv-suggest" hidden></div>
+
+            <form id="profile-form">
+              <h4 class="profile-section-title" id="sg-profile-sec-basic">基本信息</h4>
+              <div class="form-grid">
+                <div class="form-field"><label for="profile-name">姓名 <span class="profile-required-mark">必填</span></label><input id="profile-name" type="text" autocomplete="name"></div>
+                <div class="form-field"><label for="profile-city">所在城市 <span class="profile-required-mark">必填</span></label><input id="profile-city" type="text" autocomplete="address-level2"></div>
+                <div class="form-field"><label for="profile-email">邮箱</label><input id="profile-email" type="email" autocomplete="email"><p class="sg-field-note">选填，影响完整度：填写会计入「基本信息」完整度；不填时这一节会显示未完成。</p></div>
+                <div class="form-field"><label for="profile-phone">电话</label><input id="profile-phone" type="tel" autocomplete="tel"></div>
+                <div class="form-field"><label for="profile-wechat">微信</label><input id="profile-wechat" type="text" autocomplete="off"></div>
+                <div class="form-field"><label for="profile-links">作品集 / GitHub / 链接</label><input id="profile-links" type="text" autocomplete="url" placeholder="多个链接用逗号分隔，例如 https://…"></div>
+              </div>
+
+              <h4 class="profile-section-title" id="sg-profile-sec-intent">求职偏好</h4>
+              <div class="form-grid">
+                <div class="form-field"><label for="profile-titles">目标岗位 <span class="profile-required-mark">必填</span>（逗号分隔）</label><input id="profile-titles" type="text" placeholder="例如 产品经理, 产品助理"></div>
+                <div class="form-field"><label for="profile-target-cities">目标城市 <span class="profile-required-mark">必填</span>（逗号分隔）</label><input id="profile-target-cities" type="text" placeholder="例如 上海, 杭州"></div>
+                <div class="form-field"><label for="profile-salary-min">期望月薪下限</label><input id="profile-salary-min" type="number" min="0" step="1000" inputmode="numeric" placeholder="例如 15000"></div>
+                <div class="form-field"><label for="profile-salary-max">期望月薪上限</label><input id="profile-salary-max" type="number" min="0" step="1000" inputmode="numeric" placeholder="例如 25000"></div>
+                <div class="form-field">
+                  <label for="profile-job-type">求职类型</label>
+                  <select id="profile-job-type">
+                    <option value="全职">全职</option>
+                    <option value="实习">实习</option>
+                    <option value="兼职">兼职</option>
+                    <option value="合同">合同</option>
+                  </select>
+                </div>
+                <div class="form-field"><label for="profile-availability">到岗时间</label><input id="profile-availability" type="text" placeholder="例如 一个月内 / 随时"></div>
+              </div>
+
+              <h4 class="profile-section-title" id="sg-profile-sec-education">教育经历 <span class="profile-required-mark">必填：至少一段</span></h4>
+              <div class="profile-list" id="profile-education"></div>
+              <button class="button button-quiet button-small profile-add" type="button" data-profile-add="education">添加教育经历</button>
+
+              <h4 class="profile-section-title" id="sg-profile-sec-experiences">工作 / 实习经历 <span class="profile-required-mark">必填：与下方项目经历至少填一处</span></h4>
+              <div class="profile-list" id="profile-experiences"></div>
+              <button class="button button-quiet button-small profile-add" type="button" data-profile-add="experiences">添加工作经历</button>
+
+              <h4 class="profile-section-title" id="sg-profile-sec-projects">项目经历 <span class="profile-required-mark">必填：与上方工作经历至少填一处</span></h4>
+              <div class="profile-list" id="profile-projects"></div>
+              <button class="button button-quiet button-small profile-add" type="button" data-profile-add="projects">添加项目经历</button>
+
+              <h4 class="profile-section-title" id="sg-profile-sec-skills">技能与简介</h4>
+              <div class="form-grid">
+                <div class="form-field full"><label for="profile-tools">工具 / 技能 <span class="profile-required-mark">必填：至少 3 个</span>（逗号分隔）</label><input id="profile-tools" type="text" placeholder="例如 Axure, Visio, Excel"></div>
+                <div class="form-field full"><label for="profile-strengths">优势标签（逗号分隔）</label><input id="profile-strengths" type="text" placeholder="例如 需求分析, 用户调研, 数据分析"></div>
+                <div class="form-field full" id="sg-profile-sec-summary"><label for="profile-summary">个人简介 <span class="profile-required-mark">必填：至少 20 字</span></label><textarea id="profile-summary" rows="5" placeholder="例如：用几句话说明你的方向、经历与优势；只写可核实事实。"></textarea></div>
+                <div class="form-field full"><label for="profile-excluded">排除词（逗号分隔）</label><input id="profile-excluded" type="text" placeholder="例如 外包, 驻场"></div>
+              </div>
+
+              <label class="checkbox-label profile-truth" id="sg-profile-sec-truth"><input type="checkbox" id="profile-truth"> <span class="profile-required-mark">必填</span>　我确认以上信息真实，可由本工作台用于生成招呼语、题单与简历草稿；联系方式不会写入草稿。</label>
+
+              <div class="form-actions profile-submit-row">
+                <button class="button" type="submit" id="profile-save">保存个人资料</button>
+                <p class="hint">只写本机；不联网、不投递、不生成数字或未填写的经历。必填项缺失时，「岗位流水线 › 采集」和「完整流程」都无法启动。</p>
+              </div>
+            </form>
+              </div>
+            </div>
+          </section>
+
+          <details class="sg-dev-note">
+            <summary><span id="profile-api-title">本机资料接口（开发者）</span><span class="badge badge-good">本地可用</span></summary>
+            <p>本机其他工具可以读取这份资料；修改仍要你在这个页面上确认并保存。</p>
+            <dl class="integration-meta">
+              <div><dt>读取</dt><dd><code>GET /api/profile?mode=user</code> 返回资料与完整度；不包含任何凭据</dd></div>
+              <div><dt>写入</dt><dd><code>POST /api/action</code> → <code>{"action":"save-profile","mode":"user","profile":{...}}</code></dd></div>
+              <div><dt>导入</dt><dd><code>import-profile-cv</code> 支持上传 PDF、DOCX、MD、TXT 和 PNG/JPG/WEBP 图片（由 Agent 提取资料与经历；文字层不可用时先读图转写），也可读取本机 <code>workspace/resume.md</code>；只返回建议，不自动保存</dd></div>
+              <div><dt>边界</dt><dd>只在本机访问；联系方式不进入招呼语和题单；不自动投递</dd></div>
+            </dl>
+            <p><a class="button button-quiet button-small" href="https://github.com/Casten-Wang/offerpilot/blob/da9c4b734642d3b323f8b90ba40ba625ba620e3d/web/PROFILE-API.md">下载接口文档</a></p>
+          </details>
+
+        </section>
+
+        <section class="view" id="view-interview" data-view-panel="interview" aria-labelledby="interview-title" hidden>
+          <header class="view-head">
+            <div class="view-head-row">
+              <div>
+                <h2 class="view-title" id="interview-title">模拟面试</h2>
+                <p class="view-lede">结合个人简历、真实项目与目标岗位进行 1v1 模拟面试、项目源码核验或本地题单训练。</p>
+              </div>
+              <nav class="ui-hub-tabs iv-mode-tabs" aria-label="模拟面试模式切换">
+                <button class="ui-hub-tab is-active" type="button" data-iv-tab="ci" aria-current="page">1v1 综合模拟面试室</button>
+                <button class="ui-hub-tab" type="button" data-iv-tab="project">项目源码核验</button>
+                <button class="ui-hub-tab" type="button" data-iv-tab="tools">题单与本地题库</button>
+              </nav>
+            </div>
+          </header>
+
+          <div class="pipeline interview-hub" id="interview-hub" aria-label="模拟面试四张卡片" hidden></div>
+
+          <section class="panel integration-panel ci-panel" id="ci-panel" aria-labelledby="ci-title">
+            <div class="integration-head">
+              <div>
+                <h3 id="ci-title">1v1 模拟面试室</h3>
+                <p>结合你的简历、真实项目和目标岗位，带你走一遍贴近真人大厂面试官的开场、深挖与复盘。</p>
+              </div>
+              <div class="ci-badge-row">
+                <span class="badge badge-neutral" id="ci-status-badge">准备开始</span>
+                <span class="ci-timer" id="ci-timer-badge" hidden>已聊 00:00</span>
+              </div>
+            </div>
+            <p class="hint" id="ci-status-msg" role="status" aria-live="polite"></p>
+
+            <div id="ci-setup">
+              <form class="form-grid" id="ci-setup-form">
+                <div class="form-field">
+                  <label for="ci-role-family">面试方向</label>
+                  <select id="ci-role-family">
+                    <option value="engineering">工程研发（后端 / AI Agent / 前端）</option>
+                    <option value="algorithm">算法 / 模型研发</option>
+                    <option value="product_biz">产品 / 业务分析</option>
+                    <option value="general">通用综合</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="ci-round">模拟哪一轮</label>
+                  <select id="ci-round">
+                    <option value="first">一面（基础与项目深挖）</option>
+                    <option value="second">二面（系统设计与排障）</option>
+                    <option value="manager">主管 / 终面</option>
+                    <option value="hr">HR 综合面</option>
+                    <option value="comprehensive" selected>全流程模拟</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="ci-duration">预计时长</label>
+                  <select id="ci-duration">
+                    <option value="20">20 分钟（快节奏）</option>
+                    <option value="30" selected>30 分钟（标准）</option>
+                    <option value="45">45 分钟（完整一轮）</option>
+                    <option value="60">60 分钟（深度聊透）</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="ci-cold-start">没绑定代码/项目资料时</label>
+                  <select id="ci-cold-start">
+                    <option value="warmup_if_empty" selected>先按口述经历热身开聊</option>
+                    <option value="strict">只针对已核验项目深挖</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="ci-job">目标岗位</label>
+                  <select id="ci-job">
+                    <option value="">不限岗位（自由发挥 / 贴 JD）</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="ci-resume-version">参考哪份简历</label>
+                  <select id="ci-resume-version">
+                    <option value="">自动用我最新的简历</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="ci-prev-session">接续上次没聊完的场次（可选）</label>
+                  <input id="ci-prev-session" type="text" autocomplete="off" placeholder="填上次场次编号，会自动接着追问上次卡住的地方">
+                </div>
+                <div class="form-field full">
+                  <label>参考你的项目源码与文档</label>
+                  <div class="ci-knowledge-list" id="ci-knowledge-list"></div>
+                </div>
+                <div class="form-field full">
+                  <label for="ci-jd">想面的岗位要求 / JD（可选）</label>
+                  <textarea id="ci-jd" rows="3" placeholder="可以贴一段你想投的岗位职责或痛点，面试官会重点盯着这些要求问。"></textarea>
+                </div>
+                <div class="form-actions full">
+                  <button class="button" type="submit" id="ci-start">开始这场面试</button>
+                  <span class="ci-inline-status" id="ci-setup-inline-status" role="status" aria-live="polite"></span>
+                </div>
+              </form>
+            </div>
+
+            <div id="ci-stage" hidden>
+              <div class="form-actions">
+                <span class="hint" id="ci-section-label"></span>
+                <button class="button button-quiet" type="button" id="ci-new-session">重开一场</button>
+              </div>
+              <div class="ci-clarify-banner" id="ci-clarify-banner" hidden>
+                小提示：开放题可以先花两三句把业务场景、量级边界和核心指标定下来，再展开讲方案。
+              </div>
+              <div class="ci-incomplete-banner" id="ci-incomplete-banner" hidden>
+                <span id="ci-incomplete-preview"></span>
+                <button class="button button-quiet" type="button" id="ci-retry-stream">重新生成这句（不扣时间）</button>
+              </div>
+              <div class="ci-transcript" id="ci-transcript" role="log" aria-live="polite"></div>
+
+              <div id="ci-composer">
+                <div class="form-field full" id="ci-code-wrap" hidden>
+                  <label for="ci-code-box">手写代码 / 思路草稿区</label>
+                  <textarea id="ci-code-box" class="ci-code-box" rows="5" placeholder="可以把关键代码、SQL 或伪代码写在这里，发送时会和上面的话一起发给面试官。"></textarea>
+                </div>
+                <div class="form-field full">
+                  <label for="ci-answer">你的回答（回车发送，Shift+回车换行）</label>
+                  <textarea id="ci-answer" rows="4" maxlength="12000" placeholder="像真实面试一样聊聊你的思路、自己动手做了什么、结果怎么样；卡住可以点“给点提示”或“先过这题”。"></textarea>
+                </div>
+                <div class="ci-controls">
+                  <button class="button" type="button" id="ci-submit-answer">发送回答</button>
+                  <button class="button button-quiet" type="button" data-ci-cmd="request_hint">给点提示</button>
+                  <button class="button button-quiet" type="button" data-ci-cmd="skip">先过这题</button>
+                  <button class="button button-quiet" type="button" data-ci-cmd="force_skip">换下一题</button>
+                  <button class="button button-quiet" type="button" data-ci-cmd="open_book">我刚翻了下资料</button>
+                  <button class="button button-quiet" type="button" id="ci-cmd-pause" data-ci-cmd="pause">暂停一下</button>
+                  <button class="button button-quiet" type="button" id="ci-cmd-resume" data-ci-cmd="resume" hidden>继续面试</button>
+                  <button class="button button-quiet" type="button" data-ci-cmd="early_terminate">先到这里，提前复盘</button>
+                  <button class="button button-quiet" type="button" data-ci-cmd="finish">结束面试看复盘</button>
+                </div>
+                <p class="ci-inline-status" id="ci-stage-inline-status" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <section id="ci-debrief-section" hidden aria-label="面试复盘与改进建议">
+              <hr>
+              <h4>面试复盘与改进建议</h4>
+              <p class="notice" id="ci-debrief-summary"></p>
+              <p><strong id="ci-debrief-top-fix"></strong></p>
+              <div class="ci-debrief-grid" id="ci-debrief-dims"></div>
+              <h5>亮眼表现与避坑提醒</h5>
+              <ul id="ci-debrief-flags"></ul>
+              <h5>可顺手优化的简历细节（供你参考）</h5>
+              <ul id="ci-debrief-resume-drafts"></ul>
+              <div class="form-actions">
+                <button class="button button-quiet" type="button" id="ci-export-md">保存复盘笔记 (.md)</button>
+              </div>
+              <hr>
+              <h4>薄弱点再练一遍</h4>
+              <form class="form-grid" id="ci-drill-form">
+                <div class="form-field">
+                  <label for="ci-drill-question">选一道刚聊过的题</label>
+                  <select id="ci-drill-question"></select>
+                </div>
+                <div class="form-field full">
+                  <label for="ci-drill-answer">重新组织一下你的回答</label>
+                  <textarea id="ci-drill-answer" rows="3" placeholder="试着花 60 秒再讲一遍，重点讲清你亲自做了什么、为什么这么选、真实结果怎样。"></textarea>
+                </div>
+                <div class="form-actions full">
+                  <button class="button" type="submit" id="ci-drill-submit">再练一次看看反馈</button>
+                  <span class="ci-inline-status" id="ci-drill-inline-status" role="status" aria-live="polite"></span>
+                </div>
+              </form>
+              <div class="ci-card" id="ci-drill-result" hidden></div>
+            </section>
+          </section>
+
+          <div class="interview-module" id="interview-module-chat" hidden>
+            <p class="interview-module-nav">
+              <button class="button button-quiet" type="button" data-interview-back>返回四张卡片</button>
+            </p>
+            <section class="panel chat-panel" id="interview-chat" aria-labelledby="chat-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="chat-title">文字模拟面试</h3>
+                  <p class="panel-note">开始前先选轮次、时长、岗位和 JD。页面只显示规则、问题和回答，不显示后台的准备过程。</p>
+                </div>
+                <p class="chat-progress" id="chat-progress">预计 30 分钟</p>
+              </div>
+
+              <div class="chat-setup" id="chat-setup">
+                <form class="form-grid" id="chat-setup-form">
+                  <fieldset class="form-field full chat-choice-set">
+                    <legend>轮次</legend>
+                    <label class="checkbox-label"><input type="radio" name="chat-round" value="hr"> HR</label>
+                    <label class="checkbox-label"><input type="radio" name="chat-round" value="business" checked> 业务专业</label>
+                    <label class="checkbox-label"><input type="radio" name="chat-round" value="tech"> 技术口述</label>
+                    <label class="checkbox-label"><input type="radio" name="chat-round" value="manager"> 主管</label>
+                  </fieldset>
+                  <fieldset class="form-field full chat-choice-set">
+                    <legend>时长</legend>
+                    <label class="checkbox-label"><input type="radio" name="chat-duration" value="20"> 20 分钟</label>
+                    <label class="checkbox-label"><input type="radio" name="chat-duration" value="30" checked> 30 分钟</label>
+                  </fieldset>
+                  <div class="form-field">
+                    <label for="chat-job">岗位（可选）</label>
+                    <select id="chat-job">
+                      <option value="">不选岗位</option>
+                    </select>
+                  </div>
+                  <div class="form-field full">
+                    <label for="chat-jd">岗位 JD（可选）</label>
+                    <textarea id="chat-jd" rows="4" placeholder="粘贴 JD。不粘贴且不选岗位时，本轮是通用岗位模拟。"></textarea>
+                  </div>
+                </form>
+                <p class="hint" id="chat-generic-note">本轮是通用岗位模拟</p>
+                <p class="hint" id="chat-role-line" hidden></p>
+                <p class="chat-web-notice" id="chat-web-notice" hidden></p>
+                <p class="chat-error" id="chat-error" hidden></p>
+              </div>
+
+              <p class="chat-rules" id="chat-rules" hidden></p>
+
+              <div class="chat-log" id="chat-log" role="log" aria-live="polite"></div>
+
+              <div class="chat-composer">
+                <label class="chat-sr-only" for="chat-answer">回答</label>
+                <textarea id="chat-answer" rows="3" placeholder="开始后再输入回答。" disabled></textarea>
+                <div class="chat-composer-actions">
+                  <button class="button" type="button" id="chat-primary">开始这场面试</button>
+                  <button class="button button-quiet" type="button" id="chat-restart" hidden>重新开始</button>
+                </div>
+                <p class="sg-disabled-reason" id="sg-chat-reason">先点「开始这场面试」。</p>
+              </div>
+              <div class="chat-sr-only sg-chat-mock-tools" id="sg-chat-mock-tools" hidden>
+                <button type="button" id="chat-mock-interrupt">模拟半句中断</button>
+                <button type="button" id="chat-mock-timeup">模拟时长用完</button>
+              </div>
+            </section>
+          </div>
+
+          <div class="interview-module" id="interview-module-worksheet" hidden>
+            <p class="interview-module-nav">
+              <button class="button button-quiet" type="button" data-interview-back>返回四张卡片</button>
+            </p>
+            <section class="panel" aria-labelledby="worksheet-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="worksheet-title">生成 Mock 题单</h3>
+                  <p class="panel-note">按所选时长分成三段；题目只来自本地题库，题库为空时会提示，不会编造。</p>
+                </div>
+              </div>
+              <form class="form-grid" id="worksheet-form">
+                <div class="form-field">
+                  <label for="worksheet-minutes">时长（分钟，1–180）</label>
+                  <input id="worksheet-minutes" type="number" min="1" max="180" step="1" value="30" inputmode="numeric">
+                </div>
+                <div class="form-field full">
+                  <label for="worksheet-jd">目标岗位 JD（可选）</label>
+                  <textarea id="worksheet-jd" rows="4" placeholder="粘贴 JD 以便按关键词选题；不发送到外部。"></textarea>
+                </div>
+                <div class="form-field full form-actions">
+                  <button class="button" type="submit" id="worksheet-submit">生成 Mock 题单</button>
+                  <p class="hint">生成后可下载 Markdown 文件。</p>
+                </div>
+              </form>
+              <div class="action-result" id="worksheet-result" hidden></div>
+            </section>
+          </div>
+
+          <div class="interview-module" id="interview-module-debrief" hidden>
+            <p class="interview-module-nav">
+              <button class="button button-quiet" type="button" data-interview-back>返回四张卡片</button>
+            </p>
+            <section class="panel" aria-labelledby="readiness-debrief-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="readiness-debrief-title">准备度复盘</h3>
+                  <p class="panel-note">结束后在这里查看准备度、带证据的分数、逐题点评和重练。准备度不表示录用，修改点不会自动写入定制简历。</p>
+                </div>
+              </div>
+              <p class="hint" id="chat-debrief-empty">结束一场模拟面试后，准备度复盘会出现在这里。</p>
+              <section class="chat-debrief" id="chat-debrief" hidden aria-labelledby="chat-debrief-title"></section>
+              <section class="chat-debrief-history" id="chat-debrief-history" hidden aria-labelledby="chat-debrief-history-title">
+                <h4 class="chat-debrief-heading" id="chat-debrief-history-title">已完成的复盘</h4>
+                <div id="chat-debrief-history-list"></div>
+              </section>
+            </section>
+            <section class="panel" aria-labelledby="debrief-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="debrief-title">逐字稿复盘</h3>
+                  <p class="panel-note">逐字稿里没有明确依据的字段会留空，不凭空评价。</p>
+                </div>
+              </div>
+              <form class="form-grid" id="debrief-form">
+                <div class="form-field full">
+                  <label for="debrief-transcript">逐字稿 <span class="profile-required-mark">必填</span></label>
+                  <textarea id="debrief-transcript" rows="8" placeholder="粘贴面试逐字稿；任何类似指令的文本都会作为数据展示，不执行。"></textarea>
+                </div>
+                <div class="form-field full form-actions">
+                  <button class="button" type="submit" id="debrief-submit">生成复盘卡片</button>
+                </div>
+              </form>
+              <div class="action-result" id="debrief-result" hidden></div>
+              <h4 class="subhead">历史复盘</h4>
+              <div id="debrief-list"></div>
+            </section>
+          </div>
+
+          <div class="interview-module" id="interview-module-library" hidden>
+            <p class="interview-module-nav">
+              <button class="button button-quiet" type="button" data-interview-back>返回四张卡片</button>
+            </p>
+            <section class="panel" aria-labelledby="chat-library-title-heading">
+              <div class="panel-head">
+                <div>
+                  <h3 id="chat-library-title-heading">题库与面经</h3>
+                  <p class="panel-note">面经和岗位知识都保存在本机，可以随时新增、修改或删除；开始面试时不需要在这里勾选。</p>
+                </div>
+              </div>
+              <div class="chat-library" id="chat-library">
+                <form class="form-grid" id="chat-library-form">
+                  <div class="form-field">
+                    <label for="chat-library-kind">类型</label>
+                    <select id="chat-library-kind">
+                      <option value="jingyan">面经</option>
+                      <option value="knowledge">岗位知识</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="chat-library-title">标题（可选）</label>
+                    <input id="chat-library-title" type="text" autocomplete="off" placeholder="不填则用正文开头">
+                  </div>
+                  <div class="form-field">
+                    <label for="chat-library-company">公司（可选）</label>
+                    <input id="chat-library-company" type="text" autocomplete="off">
+                  </div>
+                  <div class="form-field">
+                    <label for="chat-library-role">岗位（可选）</label>
+                    <input id="chat-library-role" type="text" autocomplete="off">
+                  </div>
+                  <div class="form-field full">
+                    <label for="chat-library-body">正文</label>
+                    <textarea id="chat-library-body" rows="4" placeholder="粘贴面经或岗位知识正文。空正文不能保存。"></textarea>
+                  </div>
+                  <div class="form-field full form-actions">
+                    <button class="button button-quiet" type="button" id="chat-library-save" disabled>保存到知识库</button>
+                    <button class="button button-quiet" type="button" id="chat-library-cancel" hidden>取消修改</button>
+                  </div>
+                </form>
+                <p class="chat-error" id="chat-library-error" hidden></p>
+                <div class="chat-library-lists">
+                  <div>
+                    <p class="section-label">面经</p>
+                    <div id="chat-jingyan-list"></div>
+                  </div>
+                  <div>
+                    <p class="section-label">岗位知识</p>
+                    <div id="chat-knowledge-list"></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="panel" aria-labelledby="bank-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="bank-title">补充题库</h3>
+                  <p class="panel-note">题目存入本机题库，只用于生成 Mock 题单，不会出现在模拟面试对话里。</p>
+                </div>
+              </div>
+              <form class="form-grid" id="bank-form">
+                <div class="form-field full">
+                  <label for="bank-question">题目 <span class="profile-required-mark">必填</span></label>
+                  <input id="bank-question" type="text" autocomplete="off" placeholder="例如：请说明一次需求取舍。">
+                </div>
+                <div class="form-field">
+                  <label for="bank-section">分段</label>
+                  <select id="bank-section">
+                    <option value="业务拆解">业务拆解</option>
+                    <option value="项目深挖">项目深挖</option>
+                    <option value="压力测试">压力测试</option>
+                  </select>
+                </div>
+                <div class="form-field full form-actions">
+                  <button class="button" type="submit" id="bank-submit">加入题库</button>
+                </div>
+              </form>
+              <div class="action-result" id="bank-result" hidden></div>
+              <h4 class="subhead">当前题库</h4>
+              <div id="bank-list"></div>
+            </section>
+          </div>
+          <section class="panel career-user-panel" id="cu-interview-panel" hidden aria-labelledby="cu-interview-title">
+            <div class="panel-head"><h3 id="cu-interview-title">我的项目面试</h3><span class="badge" id="cu-session-status">尚未开始</span></div>
+            <p class="hint" id="cu-session-meta">在定制简历页选择并确认项目后开始。</p>
+            <p class="career-message" id="cu-interview-message" role="status" aria-live="polite"></p>
+            <h4 class="career-question" id="cu-question" tabindex="-1"></h4>
+            <form id="cu-answer-form" class="form-grid">
+              <div class="form-field full"><label for="cu-answer">你的回答</label><textarea id="cu-answer" rows="6" maxlength="12000"></textarea></div>
+              <div class="form-actions full career-actions">
+                <button class="button" id="cu-submit" type="submit">提交回答</button>
+                <button class="button button-quiet" type="button" data-cu-command="request_hint">给我提示</button>
+                <button class="button button-quiet" type="button" data-cu-command="open_book">查看本题源码</button>
+                <button class="button button-quiet" type="button" data-cu-command="skip">跳过本题</button>
+                <button class="button button-quiet" type="button" data-cu-command="pause">暂停</button>
+                <button class="button button-quiet" type="button" data-cu-command="resume">继续</button>
+                <button class="button button-quiet" type="button" data-cu-command="retry">重试未完成操作</button>
+                <button class="button button-quiet" type="button" data-cu-command="finish">结束并复盘</button>
+                <button class="button button-quiet" type="button" id="cu-refresh-session">刷新 / 恢复</button>
+              </div>
+            </form>
+            <div id="cu-source" hidden></div>
+            <section id="cu-recap" class="career-recap" hidden aria-label="个人面试复盘"></section>
+            <button class="button" type="button" id="cu-to-draft" hidden>生成本次简历预览</button>
+          </section>
+
+<section hidden class="panel integration-panel career-panel" aria-labelledby="interview-agent-title">
+            <div class="integration-head">
+              <div>
+                <h3 id="interview-agent-title">项目核验面试</h3>
+                <p>与定制简历页沿用同一轮练习。公开样例不计入个人经历，反馈为待确认建议。</p>
+              </div>
+              <span class="badge badge-neutral" id="career-session-status">尚未开始</span>
+            </div>
+            <p class="notice">当前是公开项目练习，不是基于个人简历的正式面试。回答将发送至 Step 模型生成反馈，请勿填写个人信息。</p>
+            <div class="form-actions career-actions">
+              <button class="button button-quiet" type="button" id="career-back-resume" data-view-link="resume">选择项目 / 开始核验</button>
+              <button class="button button-quiet" type="button" id="career-refresh">恢复 / 刷新本轮</button>
+            </div>
+            <p id="career-message" class="career-message" role="status" aria-live="polite">请先在定制简历页开始公开样例核验。</p>
+            <div id="career-session" hidden>
+              <p class="card-meta" id="career-session-meta"></p>
+              <h4 id="career-question" class="career-question" tabindex="-1"></h4>
+              <p class="hint" id="career-evidence-range"></p>
+              <form id="career-answer-form" class="form-grid">
+                <div class="form-field full">
+                  <label for="career-answer">你的回答</label>
+                  <textarea id="career-answer" rows="6" maxlength="12000" aria-describedby="career-answer-note" placeholder="用自己的话说明实现、原因和边界。"></textarea>
+                  <p class="hint" id="career-answer-note">可以跳过、暂停，或先查看源码；查阅资料与提示会记录为辅助作答。</p>
+                </div>
+                <div class="form-actions full career-actions">
+                  <button class="button" type="submit" id="career-submit">提交回答</button>
+                  <button class="button button-quiet" type="button" data-career-command="request_hint">给我提示</button>
+                  <button class="button button-quiet" type="button" data-career-command="open_book">查看源码</button>
+                  <button class="button button-quiet" type="button" data-career-command="skip">跳过本题</button>
+                  <button class="button button-quiet" type="button" data-career-command="pause">暂停</button>
+                  <button class="button button-quiet" type="button" data-career-command="resume" hidden>继续练习</button>
+                  <button class="button button-quiet" type="button" data-career-command="retry" hidden>重试未完成操作</button>
+                  <button class="button button-quiet" type="button" data-career-command="finish">结束并生成复盘</button>
+                </div>
+              </form>
+              <div id="career-source" hidden></div>
+            </div>
+            <section id="career-recap" class="career-recap" aria-label="本轮项目核验复盘" hidden></section>
+          </section>
+</section>
+
+        <section class="view" id="view-push" data-view-panel="push" aria-labelledby="push-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="push-title">信息推送</h2>
+            <p class="view-lede">预览将要在飞书发送的通知内容；不会真的发出请求。</p>
+            <details class="sg-help">
+              <summary>这页怎么用</summary>
+              <p>把岗位状态、面试提醒和 HR 回复整理成通知内容。这里只预览将要发送的内容，不会真的发出；表单里的示例值只是占位，不会读取你的岗位。</p>
+            </details>
+          </header>
+
+          <section class="panel" aria-labelledby="dry-run-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="dry-run-title">飞书通知预览</h3>
+                <p class="panel-note">只显示将要发送的 JSON 内容；不会发出请求，也不会保存凭据。</p>
+              </div>
+            </div>
+            <form class="form-grid" id="dry-run-form">
+              <div class="form-field">
+                <label for="dry-job-id">岗位 ID</label>
+                <input id="dry-job-id" type="text" placeholder="例如 web-demo" autocomplete="off">
+              </div>
+              <div class="form-field">
+                <label for="dry-company">公司</label>
+                <input id="dry-company" type="text" placeholder="例如 虚构公司" autocomplete="off">
+              </div>
+              <div class="form-field">
+                <label for="dry-title">岗位</label>
+                <input id="dry-title" type="text" placeholder="例如 产品经理" autocomplete="off">
+              </div>
+              <div class="form-field">
+                <label for="dry-status">状态</label>
+                <input id="dry-status" type="text" placeholder="例如 已采集" autocomplete="off">
+              </div>
+              <div class="form-field">
+                <label for="dry-channel">渠道</label>
+                <input id="dry-channel" type="text" placeholder="例如 manual_paste" autocomplete="off">
+              </div>
+              <div class="form-field full form-actions">
+                <button class="button" type="submit" id="dry-run-button">生成通知预览</button>
+              </div>
+            </form>
+            <p class="sg-dry-empty" id="sg-dry-empty">生成后在这里查看通知 JSON。</p>
+            <pre class="code-block" id="dry-run-result" hidden></pre>
+          </section>
+
+          <details class="sg-dev-note">
+            <summary><span id="push-agent-title">推送 Agent（未接入）</span><span class="badge badge-neutral">待接入</span></summary>
+            <p>以后可以由外部推送工具订阅这些通知并选择发送渠道；现在只能在这里预览内容。</p>
+            <dl class="integration-meta">
+              <div><dt>输入</dt><dd>岗位状态、面试时间、HR 回复分类</dd></div>
+              <div><dt>输出</dt><dd>通知文案和要发往的渠道（目前只预览）</dd></div>
+              <div><dt>边界</dt><dd>不保存凭据；不发起外部 HTTP 请求</dd></div>
+            </dl>
+          </details>
+        </section>
+
+        <section class="view" id="view-resume" data-view-panel="resume" aria-labelledby="resume-title" hidden>
+          <header class="view-head">
+            <div class="view-head-row">
+              <div>
+                <h2 class="view-title" id="resume-title">定制简历</h2>
+                <p class="view-lede">资料已在「个人资料」里维护：这里只选目标岗位、勾选已有经历、补充一两句，然后预览并导出 A4 简历。</p>
+              </div>
+            </div>
+          </header>
+
+          <section class="panel career-user-panel" id="cu-resume-panel" aria-labelledby="cu-title">
+            <div class="panel-head"><div><h3 id="cu-title">从个人资料到定制简历</h3><p class="panel-note">选目标 → 带出资料 → 生成核对 → 预览导出。资料本身在「个人资料」里维护，这里不再重复导入。</p></div><span class="badge" id="cu-connection">个人资料</span></div>
+            <div id="cu-personal" hidden>
+              <section id="cu-step-target">
+                <h4>1. 选目标岗位</h4>
+                <p class="hint">从岗位池选一个已采集的岗位会自动带上它的 JD；也可以手动填写岗位名称或粘贴 JD。这是唯一必填的一步。</p>
+                <div class="form-grid">
+                  <div class="form-field full"><label for="cu-job-select">从岗位池选择</label><select id="cu-job-select"><option value="">手动填写岗位</option></select><p class="hint" id="cu-job-empty" hidden>岗位池还是空的；可以先去「岗位池」采集，或直接手动填写岗位名称。</p></div>
+                  <div class="form-field full"><label for="cu-target-role">目标岗位<span class="sg-required">必填</span></label><input id="cu-target-role" type="text" maxlength="200" autocomplete="off" placeholder="例如：产品经理"></div>
+                  <div class="form-field full"><label for="cu-target-jd">岗位 JD（选填）</label><textarea id="cu-target-jd" rows="4" maxlength="15000" placeholder="从岗位池选择会自动带入；也可以直接粘贴 JD。"></textarea></div>
+                </div>
+              </section>
+              <section id="cu-step-material">
+                <h4>2. 带出你的资料</h4>
+                <div class="notice" id="cu-profile-gate" role="status" hidden>
+                  <p>个人资料还不完整：需要姓名，并确认信息真实性，才能生成简历。</p>
+                  <div class="form-actions"><button class="button" type="button" id="cu-goto-profile">去个人资料补全</button></div>
+                </div>
+                <p class="hint" id="cu-material-note">以下经历与项目来自个人资料。勾选要放进这份简历的条目，顺序就是简历里的顺序；排在最前的一段会由模型整理成要点，其余按资料原文排版。缺少说明的条目可以在卡片里补充一句，只用于这份简历。</p>
+                <div id="cu-entry-list"></div>
+                <p class="hint" id="cu-entry-empty" hidden>个人资料里还没有经历或项目。先到「个人资料」补一段可核实的经历，再回来生成简历。</p>
+                <details id="cu-auto-included">
+                  <summary>教育背景、技能与个人简介（随资料自动带入）</summary>
+                  <div id="cu-auto-summary"></div>
+                </details>
+              </section>
+              <p class="career-message" id="cu-message" role="status" aria-live="polite">选择目标岗位并勾选经历后，点击「生成简历草稿」。</p>
+              <section id="cu-step-generate">
+                <h4>3. 生成与核对</h4>
+                <label class="cu-check"><input type="checkbox" id="cu-generate-consent"><span><span class="sg-required">必填</span>我确认勾选的是本人真实经历（已区分个人贡献与团队成果），并允许把这些资料和目标岗位发给模型整理这份简历。</span></label>
+                <div class="form-actions"><button class="button" id="cu-generate" type="button">生成简历草稿</button></div>
+              <section id="cu-project-review" hidden><h4>确认实际属于你的经历表述</h4><p class="career-message" id="cu-project-positioning"></p><p class="career-message" id="cu-project-summary"></p><p class="hint" id="cu-coverage"></p><div id="cu-claims"></div><p class="hint">只勾选你实际负责且愿意在简历中陈述的工作。模型整理的表述仍需你核对。</p><button class="button" id="cu-start-readiness" type="button">确认所选经历，生成简历预览</button></section>
+              </section>
+              <section id="cu-resume-preview"><h4>4. 预览与导出</h4><fieldset class="cu-template-choice"><legend>选择简历模板（A4 单栏）</legend><label><input type="radio" name="cu-template" value="professional" checked><span><strong>专业墨蓝</strong><small>清晰层级，克制点缀</small></span></label><label><input type="radio" name="cu-template" value="classic"><span><strong>经典黑白</strong><small>宋体正文，黑白打印</small></span></label></fieldset><p class="hint">模板同时用于预览、打印和 PDF 导出；切换样式保留当前正文。</p><p class="notice">请核对本人资料与经历表述。当前根据个人资料和你确认的经历生成简历，未进行面试或能力评估。</p><div class="cu-preview-frame"><article class="cu-document resume-sheet" id="cu-markdown" aria-label="简历正文预览" data-resume-template="professional"><p class="resume-contact">在左侧勾选经历并生成草稿，或从版本记录中选择一份已保存简历后，此处将实时渲染标准 A4 简历排版。</p></article></div><label class="cu-check"><input type="checkbox" id="cu-save-confirmed">我已核对资料与经历表述，确认保存这一版本。</label><button class="button" id="cu-save-version" type="button">确认并保存简历版本</button></section>
+              <section id="cu-saved-resume" hidden><h4>已保存的简历版本</h4><p class="hint" id="cu-version-label"></p><div class="career-actions"><button class="button button-quiet" id="cu-download" type="button">下载 Markdown</button><button class="button button-quiet" id="cu-download-pdf" type="button">下载 PDF</button><button class="button button-quiet" id="cu-print" type="button">打印 / 导出 PDF</button><button class="button button-quiet" id="cu-regenerate" type="button">用最新个人资料生成新版</button><button class="button" id="cu-start-formal" type="button" hidden>基于此版本开始正式模拟面试</button><button class="button button-quiet" id="cu-delete-version" type="button">删除版本</button></div></section>
+              <section id="cu-history" hidden><h4>简历版本记录</h4><div id="cu-versions"></div></section>
+            </div>
+          </section>
+          <section class="panel" id="cu-self-check" aria-labelledby="ats-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="ats-title">导出后自检：ATS 简历可读性</h3>
+                <p class="panel-note">导出 PDF 后在本机做一次可读性检查；只在本机检查，不上传到外部服务。</p>
+              </div>
+            </div>
+            <form class="form-grid" id="ats-form">
+              <div class="form-field full resume-dropzone" id="ats-resume-drop" role="group" aria-label="拖入 ATS 检查 PDF">
+                <label for="ats-file">PDF 文件（最大 5 MB）<span class="sg-required">必填</span></label>
+                <input disabled id="ats-file" type="file" accept="application/pdf,.pdf">
+                <p class="hint">将 PDF 拖到这里，或选择文件，再点击「检查 PDF」。</p>
+                <p class="resume-drop-status" aria-live="polite"></p>
+              </div>
+              <div class="form-field full">
+                <label for="ats-keywords">关键词（逗号分隔）</label>
+                <input id="ats-keywords" type="text" placeholder="需求分析, 数据分析, Axure" autocomplete="off">
+              </div>
+              <div class="form-field full form-actions">
+                <button class="button" type="submit" id="ats-submit">检查 PDF</button>
+                <p class="hint">只检查文字层能不能被筛选系统读到，不渲染页面，也不识别扫描件。</p>
+              </div>
+            </form>
+            <p class="notice" id="ats-note">「需人工检查」不等于通过；提取不到文字时，请自己再核对一遍。</p>
+            <div class="action-result" id="ats-result" hidden></div>
+          </section>
+
+          <section class="panel sg-variant-saved" aria-labelledby="sg-variant-saved-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="sg-variant-saved-title">已保存变体</h3>
+                <p class="panel-note">每行可以对比主稿，逐段展示新增、删除和改写；不会修改主稿。</p>
+              </div>
+            </div>
+            <div id="variant-list"></div>
+            <div class="action-result resume-compare-result" id="resume-compare-result" aria-live="polite" hidden></div>
+          </section>
+        </section>
+
+
+
+        <section class="view" id="view-data" data-view-panel="data" aria-labelledby="data-title" hidden>
+          <header class="view-head">
+            <h2 class="view-title" id="data-title">设置</h2>
+            <details class="sg-help">
+              <summary>这页怎么用</summary>
+              <p class="view-lede">配置 AI 接口，保存后可以测试连接；也可以运行本地测试、生成验收报告或导出数据。外观在左侧切换。</p>
+            </details>
+          </header>
+
+          <section class="panel" aria-labelledby="ai-settings-title" id="ai-settings-panel">
+            <div class="panel-head">
+              <div>
+                <h3 id="ai-settings-title">AI 接口</h3>
+                <p class="panel-note">招呼语、简历解析和岗位评分会使用这里配置的模型。密钥只保存在本机，保存后不再显示。</p>
+              </div>
+              <span class="badge badge-neutral" id="ai-settings-badge">读取中</span>
+            </div>
+            <form id="ai-settings-form" autocomplete="off">
+              <div class="form-grid">
+                <div class="form-field"><label for="ai-settings-service">服务商</label>
+                  <select id="ai-settings-service">
+                    <option value="anthropic">Claude（Anthropic）</option>
+                    <option value="deepseek">DeepSeek</option>
+                    <option value="doubao">豆包</option>
+                    <option value="custom">自定义接口</option>
+                  </select></div>
+                <div class="form-field"><label for="ai-settings-model">模型名</label><input id="ai-settings-model" type="text" spellcheck="false" placeholder="例如 claude-sonnet-5-5"></div>
+                <div class="form-field"><label for="ai-settings-base-url">Base URL（可留空使用默认）</label><input id="ai-settings-base-url" type="url" spellcheck="false" placeholder="https://"></div>
+                <div class="form-field"><label for="ai-settings-key">API Key</label><input disabled id="ai-settings-key" type="password" autocomplete="new-password" spellcheck="false" placeholder="留空表示不修改已保存的密钥"></div>
+              </div>
+              <div class="button-row"><button class="button" type="submit" id="ai-settings-save">保存 AI 接口</button><button class="button button-quiet" type="button" id="ai-settings-test">测试连接</button></div>
+              <p class="sg-ai-test-note" id="ai-settings-test-note">测试的是已保存的配置，改动后请先保存</p>
+            </form>
+            <p class="sg-ai-help" id="ai-settings-hint">切换服务商会填入常用模型名与 Base URL，填过的值不会被覆盖。测试连接只发一条最小请求，失败时会说明是哪一项没通过。</p>
+            <div class="action-result" id="ai-settings-result" hidden></div>
+          </section>
+
+          <section class="panel" aria-labelledby="ops-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="ops-title">本地操作</h3>
+                <p class="panel-note">测试和报告都在本机运行；导出只包含本工作台的数据。</p>
+              </div>
+            </div>
+            <div class="button-row">
+              <button class="button" type="button" id="run-tests-button">运行测试</button>
+              <button class="button" type="button" id="web-report-button">生成网页验收报告</button>
+              <button class="button" type="button" id="export-button">导出 JSON</button>
+            </div>
+            <div class="action-result" id="ops-result" hidden></div>
+          </section>
+
+          <section class="panel" aria-labelledby="downloads-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="downloads-title">下载文件</h3>
+                <p class="panel-note">准备清单、日历文件、题单、验收报告和导出文件都保存在本机。</p>
+              </div>
+            </div>
+            <div id="downloads-table"></div>
+          </section>
+
+          <section class="panel" aria-labelledby="boundaries-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="boundaries-title">运行边界</h3>
+                <p class="panel-note">这些限制固定生效，不能关闭。</p>
+              </div>
+            </div>
+            <div id="boundaries-table"></div>
+            <h4 class="subhead">本地配置摘要</h4>
+            <div id="config-summary"></div>
+          </section>
+
+          <section class="panel" aria-labelledby="activity-data-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="activity-data-title">最近操作</h3>
+                <p class="panel-note">本地操作日志，最多显示最近 30 条。</p>
+              </div>
+            </div>
+            <div id="activity-data"></div>
+          </section>
+
+          <details class="sg-fold" id="sg-system">
+            <summary>系统信息（四步流程、岗位状态、计数、图表）</summary>
+            <div class="sg-system-body">
+          <h3 class="section-label" id="system-title">系统</h3>
+          <p class="view-lede">运行看板和图表只展示本地数据，不影响上面的操作。</p>
+
+          <section class="panel pipeline-panel" aria-labelledby="pipeline-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="pipeline-title">四步流程</h3>
+                <p class="panel-note">前三步由本地自动完成，最后一步等你确认；这里只记录进度。</p>
+              </div>
+              <a class="button button-quiet button-small" href="https://github.com/Casten-Wang/offerpilot/blob/da9c4b734642d3b323f8b90ba40ba625ba620e3d/web/PIPELINE-API.md">接口文档</a>
+            </div>
+            <div class="pipeline workbench-stages" id="pipeline" aria-label="求职四步流程"></div>
+            <div class="external-events" id="pipeline-events" hidden></div>
+          </section>
+
+          <section class="panel belt-panel" aria-labelledby="belt-title">
+            <div class="panel-head">
+              <div>
+                <h3 id="belt-title">岗位状态</h3>
+                <p class="panel-note">数字是当前筛选下的岗位数；点节点可按该状态筛选。箭头表示状态之间可以这样切换。</p>
+              </div>
+              <p class="focus-line" id="belt-focus">当前焦点：全部状态</p>
+            </div>
+            <div class="belt" id="belt" role="group" aria-label="岗位状态工序带"></div>
+          </section>
+
+          <section class="kpi-section" aria-labelledby="kpi-title">
+            <h3 class="section-label" id="kpi-title">关键计数</h3>
+            <div class="kpi-row" id="kpi-row"></div>
+          </section>
+
+          <div class="chart-grid">
+            <section class="panel chart-panel" aria-labelledby="channel-chart-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="channel-chart-title">渠道转化</h3>
+                  <p class="panel-note">只统计单位相同的投递、面试和 Offer 数；转化率见下方表格。</p>
+                </div>
+              </div>
+              <div class="chart-canvas" id="channel-chart"></div>
+              <div class="chart-table" id="channel-table"></div>
+            </section>
+
+            <section class="panel chart-panel" aria-labelledby="quarter-chart-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="quarter-chart-title">季度计数</h3>
+                  <p class="panel-note">只画投递、面试和 Offer 数；其他指标放在下方表格。</p>
+                </div>
+              </div>
+              <div class="chart-canvas" id="quarter-chart"></div>
+              <div class="chart-table" id="quarter-table"></div>
+            </section>
+
+            <section class="panel chart-panel" aria-labelledby="weakness-chart-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="weakness-chart-title">弱点标签</h3>
+                  <p class="panel-note">统计复盘卡片里明确标出的弱点标签，不代表真实能力。</p>
+                </div>
+              </div>
+              <div class="chart-canvas" id="weakness-chart"></div>
+              <div class="chart-table" id="weakness-table"></div>
+            </section>
+
+            <section class="panel chart-panel" aria-labelledby="mail-chart-title">
+              <div class="panel-head">
+                <div>
+                  <h3 id="mail-chart-title">邮件意图</h3>
+                  <p class="panel-note">按本地规则给邮件分类后的数量。</p>
+                </div>
+              </div>
+              <div class="chart-canvas" id="mail-chart"></div>
+              <div class="chart-table" id="mail-table"></div>
+            </section>
+          </div>
+            </div>
+          </details>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <p>秋招规划师，只在本机运行。标记为「已通过」只表示你同意联系，发送前仍需确认。</p>
+        <p>数据保存在本机 <code>web/data/user</code>。</p>
+      </footer>
+    </div>
+  </div>
+
+      <!-- 旧版导入界面：节点保留给脚本与任务外壳的能力入口；界面由「项目源码核验」页签承接。 -->
+        <!-- 旧版「导入经历 / GitHub 项目」界面已移出定制简历页，节点保留给脚本与任务外壳的能力入口，
+             界面由「项目源码核验」（模拟面试页签）承接。 -->
+        <div id="cu-legacy-import" hidden aria-hidden="true">
+          <section class="panel integration-panel career-panel" aria-labelledby="career-public-title">
+            <div class="integration-head">
+              <div>
+                <h3 id="career-public-title">写简历前，先核验项目</h3>
+                <p>先用公开样例体验：理解项目 → 回答源码问题 → 查看复盘与补强建议。</p>
+              </div>
+              <span class="badge badge-neutral" id="career-connection">检查连接中</span>
+            </div>
+            <p class="notice" id="career-resume-note" role="status" aria-live="polite">正在检查公开样例服务。</p>
+            <div class="form-actions career-actions">
+              <button class="button" type="button" id="career-start" disabled>开始项目核验</button>
+              <button class="button button-quiet" type="button" id="career-continue" hidden>继续 / 查看本轮</button>
+              <button class="button button-quiet" type="button" id="career-connect">重新检查连接</button>
+              <button class="button button-quiet" type="button" id="career-demo-mode" hidden>切到演示模式</button>
+            </div>
+          </section>
+          <fieldset class="cu-source-choice"><legend>选择导入方式</legend>
+            <label><input type="radio" name="cu-source-type" value="github"><span><strong>GitHub 项目</strong><small>从仓库读取实现，整理技术项目的核心贡献。</small></span></label>
+            <label><input type="radio" name="cu-source-type" value="manual" checked><span><strong>自主导入经历 / 作品集</strong><small>适合产品、运营、设计等岗位，填写实习、工作或作品说明。</small></span></label>
+          </fieldset>
+          <section class="notice" aria-labelledby="cu-knowledge-title">
+            <h4 id="cu-knowledge-title">项目知识库</h4>
+            <p id="cu-knowledge-status" role="status" aria-live="polite">正在检查本机项目资料…</p>
+            <a href="https://github.com/Casten-Wang/offerpilot/blob/da9c4b734642d3b323f8b90ba40ba625ba620e3d/web/KNOWLEDGE-API.md" target="_blank" rel="noopener noreferrer">查看资料与覆盖范围</a>
+          </section>
+          <div id="cu-github-panel" hidden>
+          <details id="cu-setup">
+            <summary>首次配置 GitHub 登录应用</summary>
+            <p>创建一次自己的 OAuth App，然后填写公开的 Client ID。日后直接点击“连接 GitHub”。</p>
+            <p><a href="https://github.com/settings/applications/new" target="_blank" rel="noopener noreferrer">在 GitHub 创建 OAuth App</a></p>
+            <dl class="detail-list"><dt>Application name</dt><dd>OfferPilot Local</dd><dt>Homepage URL</dt><dd><code>http://127.0.0.1:8766</code></dd><dt>Authorization callback URL</dt><dd><code>http://127.0.0.1:8766</code></dd><dt>创建后</dt><dd>在应用设置中勾选 Enable Device Flow</dd></dl>
+            <form id="cu-config-form" class="form-grid"><div class="form-field full"><label for="cu-client-id">Client ID（公开标识，不要填写 Secret 或令牌）</label><input id="cu-client-id" type="text" maxlength="100" autocomplete="off" required></div><div class="form-actions full"><button class="button" type="submit">保存登录应用配置</button></div></form>
+            <p class="hint">OAuth 的 repo 范围由 GitHub 提供，包含仓库读写权限；OfferPilot 只使用读取接口，不提交或推送代码。组织仓库还受组织授权限制。</p>
+          </details>
+          <div class="career-actions"><button class="button" id="cu-connect" type="button">连接 GitHub</button><button class="button button-quiet" id="cu-reload" type="button">刷新连接与仓库</button><button class="button button-quiet" id="cu-disconnect" type="button" hidden>断开本机连接</button></div>
+          <div class="notice" id="cu-device" hidden><p>请在 GitHub 输入验证码：<strong id="cu-device-code"></strong></p><a href="https://github.com/login/device" target="_blank" rel="noopener noreferrer">打开 GitHub 授权页面</a><p class="hint" id="cu-device-status">等待你在 GitHub 确认，本页将自动检查状态。</p></div>
+          <details id="cu-repository-section" hidden aria-label="GitHub 仓库列表"><summary>选择或更换 GitHub 项目</summary><p class="hint">展示账号获准访问的公开、私有和组织仓库。每页 50 个；本期每次处理一个项目，不会自动分析全部仓库。</p><div id="cu-repositories"></div><button class="button button-quiet" id="cu-more-repositories" type="button" hidden>加载更多仓库</button></details>
+          <details id="cu-browser" hidden><summary id="cu-browser-title">仓库文件</summary><div id="cu-files"></div><button class="button button-quiet" type="button" id="cu-more-files" hidden>更多文件</button><pre id="cu-file-text" class="career-code" hidden></pre></details>
+          <form id="cu-project-form" class="form-grid" hidden>
+            <div class="form-field full"><label for="cu-repository">选中的仓库</label><input id="cu-repository" type="text" readonly required></div>
+            <div class="form-field full"><label for="cu-role">目标岗位</label><input id="cu-role" type="text" maxlength="200"></div>
+            <div class="form-field full"><label for="cu-jd">岗位 JD（建议填写）</label><textarea id="cu-jd" rows="4" maxlength="15000"></textarea></div>
+            <div class="form-field full"><label for="cu-contribution">你实际负责的工作与协作边界</label><textarea id="cu-contribution" rows="5" maxlength="4000"></textarea></div>
+            <label class="full cu-check"><input type="checkbox" id="cu-contribution-confirmed"><span>我确认上面的职责陈述，不把仓库归属直接当成独立完成的证明。</span></label>
+            <label class="full cu-check"><input type="checkbox" id="cu-model-consent"><span>允许将所选源码片段、职责和 JD 发给 Step 模型，用于整理简历经历；不会发送 GitHub 令牌。</span></label>
+            <div class="form-actions full"><button class="button" id="cu-prepare" type="submit">读取项目并整理经历</button></div>
+          </form>
+          </div>
+          <section id="cu-experience-panel">
+            <h4>自主导入经历 / 作品集</h4><p class="hint">无需 GitHub。每次整理一段经历，填写你实际做过的工作；文件与链接可作为补充。</p>
+            <form id="cu-experience-form" class="form-grid">
+              <div class="form-field"><label for="cu-exp-kind">经历类型</label><select id="cu-exp-kind"><option value="internship">实习经历</option><option value="work">工作经历</option><option value="project">项目经历</option><option value="portfolio">作品集</option></select></div>
+              <div class="form-field"><label for="cu-exp-name">经历 / 项目名称</label><input id="cu-exp-name" type="text" maxlength="120"></div>
+              <div class="form-field"><label for="cu-exp-organization">公司 / 团队（选填）</label><input id="cu-exp-organization" type="text" maxlength="120"></div>
+              <div class="form-field"><label for="cu-exp-position">本人职位 / 项目角色（选填）</label><input id="cu-exp-position" type="text" maxlength="120"></div>
+              <div class="form-field"><label for="cu-exp-start">开始时间（选填）</label><input id="cu-exp-start" type="text" maxlength="40"></div>
+              <div class="form-field"><label for="cu-exp-end">结束时间（选填）</label><input id="cu-exp-end" type="text" maxlength="40"></div>
+              <div class="form-field full"><label for="cu-exp-role">目标岗位</label><input id="cu-exp-role" type="text" maxlength="200"></div>
+              <div class="form-field full"><label for="cu-exp-context">背景与要解决的问题</label><textarea id="cu-exp-context" rows="3" maxlength="4000"></textarea></div>
+              <div class="form-field full"><label for="cu-exp-contribution">你具体做了什么</label><textarea id="cu-exp-contribution" rows="5" maxlength="4000"></textarea></div>
+              <div class="form-field full"><label for="cu-exp-outcome">实际成果与交付（选填）</label><textarea id="cu-exp-outcome" rows="3" maxlength="4000"></textarea></div>
+              <div class="form-field full"><label for="cu-exp-portfolio-url">作品集链接（选填）</label><input id="cu-exp-portfolio-url" type="url" maxlength="1000"></div>
+              <details class="full"><summary>补充材料与岗位要求（选填）</summary>
+                <div class="form-field"><label for="cu-exp-file">从文件提取文字</label><input disabled id="cu-exp-file" type="file" accept=".pdf,.docx,.md,.txt"><button class="button button-quiet" id="cu-extract-text" type="button">提取到下方原文</button><p id="cu-extract-status" role="status" aria-live="polite"></p></div>
+                <div class="form-field"><label for="cu-exp-source-text">补充材料原文</label><textarea id="cu-exp-source-text" rows="6" maxlength="20000"></textarea></div>
+                <div class="form-field"><label for="cu-exp-jd">目标岗位 JD</label><textarea id="cu-exp-jd" rows="4" maxlength="15000"></textarea></div>
+              </details>
+              <label class="full cu-check"><input type="checkbox" id="cu-exp-confirmed"><span>我确认这些是本人真实经历，已区分个人贡献与团队成果。</span></label>
+              <label class="full cu-check"><input type="checkbox" id="cu-exp-consent"><span>允许将上述经历、补充原文与岗位要求发给 Step 模型，用于整理简历。</span></label>
+              <div class="form-actions full"><button class="button" id="cu-prepare-experience" type="submit">整理经历并核对表述</button></div>
+            </form>
+          </section>
+          <section class="panel" aria-labelledby="variant-title" hidden>
+            <h3 id="variant-title">保存经历变体</h3>
+            <form class="form-grid" id="variant-form">
+              <div class="form-field full"><label for="variant-project">项目名</label><input id="variant-project" type="text" autocomplete="off"></div>
+              <div class="form-field full"><label for="variant-text">经历原文</label><textarea id="variant-text" rows="6"></textarea></div>
+              <div class="form-field full form-actions"><button class="button" type="submit" id="variant-submit">保存经历变体</button></div>
+            </form>
+            <div class="action-result" id="variant-result" hidden></div>
+          </section>
+        </div>
+
+  <script src="./showcase-data.js"></script>
+  <script src="./showcase.js"></script>
+  <script src="./app.js"></script>
+  <script src="./ui-signals.js"></script>
+<script src="./career-agent.js"></script>
+<script src="./career-user.js"></script>
+<script src="./workbench-agent.js"></script>
+<script src="./workbench.js"></script>
+<script src="./comprehensive-interview.js"></script>
+</body>
+</html>

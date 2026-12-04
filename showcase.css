@@ -1,0 +1,12 @@
+.pages-notice {
+  flex: none;
+  margin: 0;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid currentColor;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+.pages-notice a { color: inherit; white-space: nowrap; }
+.wb-enabled .pages-notice-legacy { display: none; }
+#wb-goal-form, .wb-intents [data-wb-intent]:not([data-wb-intent="jobs"]),
+#wb-side-add, #wb-side-manage { display: none; }
